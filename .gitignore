@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+venv311/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Model files
+models/
+checkpoints/
+
+# ChromaDB
+chromadb/
+
+# Neo4j
+neo4j/data/
+neo4j/logs/
+
+# OS
+.DS_Store
+Thumbs.db
