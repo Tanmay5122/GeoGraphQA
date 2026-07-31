@@ -1,0 +1,114 @@
+{
+  "location::indus": {
+    "original_name": "Indus",
+    "canonical_name": "Indus River",
+    "entity_type": "LOCATION",
+    "entity_id": "wikidata:Q7348",
+    "wikidata_id": "Q7348",
+    "wikipedia_title": null,
+    "description": "river in Asia",
+    "confidence": 0.5833333333333334,
+    "aliases": [],
+    "resolved": true
+  },
+  "location::vijayanagara empire": {
+    "original_name": "Vijayanagara Empire",
+    "canonical_name": "Vijayanagara Empire",
+    "entity_type": "LOCATION",
+    "entity_id": "wikidata:Q167639",
+    "wikidata_id": "Q167639",
+    "wikipedia_title": null,
+    "description": "Hindu kingdom in Southern India (14th-17th century)",
+    "confidence": 0.9166666666666666,
+    "aliases": [],
+    "resolved": true
+  },
+  "organization::mughal empire": {
+    "original_name": "Mughal Empire",
+    "canonical_name": "Mughal Empire",
+    "entity_type": "ORGANIZATION",
+    "entity_id": "wikidata:Q33296",
+    "wikidata_id": "Q33296",
+    "wikipedia_title": null,
+    "description": "great Turkic descent empire ruling India (1526–1857)",
+    "confidence": 0.5833333333333334,
+    "aliases": [],
+    "resolved": true
+  },
+  "organization::east india company": {
+    "original_name": "East India Company",
+    "canonical_name": "East India Company",
+    "entity_type": "ORGANIZATION",
+    "entity_id": "wikidata:Q83164",
+    "wikidata_id": "Q83164",
+    "wikipedia_title": null,
+    "description": "British trading company (1600–1874)",
+    "confidence": 0.8166666666666668,
+    "aliases": [],
+    "resolved": true
+  },
+  "location::kashmir": {
+    "original_name": "Kashmir",
+    "canonical_name": "Kashmir",
+    "entity_type": "LOCATION",
+    "entity_id": "wikidata:Q43100",
+    "wikidata_id": "Q43100",
+    "wikipedia_title": null,
+    "description": "disputed territory between China, India and Pakistan",
+    "confidence": 0.8583333333333334,
+    "aliases": [],
+    "resolved": true
+  },
+  "organization::bharat": {
+    "original_name": "Bharat",
+    "canonical_name": "Bharat",
+    "entity_type": "ORGANIZATION",
+    "entity_id": "wikidata:Q101512829",
+    "wikidata_id": "Q101512829",
+    "wikipedia_title": null,
+    "description": "male given name",
+    "confidence": 0.525,
+    "aliases": [],
+    "resolved": true
+  },
+  "person::hindustan": {
+    "original_name": "Hindustan",
+    "canonical_name": "British Raj",
+    "entity_type": "PERSON",
+    "entity_id": "wikidata:Q129286",
+    "wikidata_id": "Q129286",
+    "wikipedia_title": null,
+    "description": "British colonial rule on the Indian subcontinent (1858–1947)",
+    "confidence": 0.65,
+    "aliases": [
+      "Hindustan"
+    ],
+    "resolved": true
+  },
+  "organization::hindustan": {
+    "original_name": "Hindustan",
+    "canonical_name": "British Raj",
+    "entity_type": "ORGANIZATION",
+    "entity_id": "wikidata:Q129286",
+    "wikidata_id": "Q129286",
+    "wikipedia_title": null,
+    "description": "British colonial rule on the Indian subcontinent (1858–1947)",
+    "confidence": 0.65,
+    "aliases": [
+      "Hindustan"
+    ],
+    "resolved": true
+  },
+  "location::mughal empire": {
+    "original_name": "Mughal Empire",
+    "canonical_name": "Mughal Empire",
+    "entity_type": "LOCATION",
+    "entity_id": "wikidata:Q33296",
+    "wikidata_id": "Q33296",
+    "wikipedia_title": null,
+    "description": "great Turkic descent empire ruling India (1526–1857)",
+    "confidence": 0.8333333333333334,
+    "aliases": [],
+    "resolved": true
+  }
+}

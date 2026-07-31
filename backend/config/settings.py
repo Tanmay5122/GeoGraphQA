@@ -79,3 +79,9 @@ CRAWL_DATA_DIR = DATASET_DIR / "crawl"
 LOG_DIR = BASE_DIR / "logs"
 
 LOG_DIR.mkdir(exist_ok=True)
+ENTITY_CACHE_DIR = DATASET_DIR / "entity_cache"
+
+ENTITY_CACHE_DIR.mkdir(
+    parents=True,
+    exist_ok=True,
+)
