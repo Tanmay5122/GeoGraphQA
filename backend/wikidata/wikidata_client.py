@@ -6,7 +6,7 @@ from typing import Any
 
 import requests
 
-from backend.graph.wikidata_rate_limiter import WikidataRateLimiter
+from backend.wikidata.wikidata_rate_limiter import WikidataRateLimiter
 
 
 logger = logging.getLogger(__name__)

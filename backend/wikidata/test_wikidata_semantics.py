@@ -1,5 +1,5 @@
-from backend.graph.wikidata_client import WikidataClient
-from backend.graph.wikidata_type_mapper import WikidataTypeMapper
+from backend.wikidata.wikidata_client import WikidataClient
+from backend.wikidata.wikidata_type_mapper import WikidataTypeMapper
 
 
 TEST_ENTITIES = {

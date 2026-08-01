@@ -1,5 +1,5 @@
 from backend.data_collection.storage.article_storage import ArticleStorage
-from backend.graph.entity_extractor import EntityExtractor
+from backend.extraction.entity_extractor import EntityExtractor
 from backend.graph.entity_normalizer import EntityNormalizer
 
 

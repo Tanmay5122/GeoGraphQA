@@ -7,11 +7,11 @@ from typing import Any
 
 import requests
 
-from backend.graph.entity_cache import EntityCache
-from backend.graph.entity_resolution_models import ResolvedEntity
-from backend.graph.graph_models import GraphNode
+from backend.extraction.entity_cache import EntityCache
+from backend.models.entity_resolution_models import ResolvedEntity
+from backend.models.graph_models import GraphNode
 from backend.graph.id_utils import create_node_id
-from backend.graph.wikidata_rate_limiter import WikidataRateLimiter
+from backend.wikidata.wikidata_rate_limiter import WikidataRateLimiter
 
 
 logger = logging.getLogger(__name__)

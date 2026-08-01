@@ -1,5 +1,5 @@
 from backend.graph.wikidata_client import WikidataClient
-from backend.graph.wikidata_ontology import WikidataOntologyResolver
+from backend.wikidata.wikidata_ontology import WikidataOntologyResolver
 
 
 TEST_ENTITIES = {
