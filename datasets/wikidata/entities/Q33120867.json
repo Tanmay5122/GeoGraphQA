@@ -1,0 +1,70 @@
+{
+  "type": "item",
+  "id": "Q33120867",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wikimedia wiki"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "MediaWiki project run by the Wikimedia Foundation"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "Wikimedia MediaWiki project"
+      },
+      {
+        "language": "en",
+        "value": "Wikimedia wikis"
+      }
+    ]
+  },
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "c2c25df76624aeb42444c24b77ae941aa5d4aad0",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 14827288,
+              "id": "Q14827288"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q33120867$368ee4d6-43eb-7b96-a8db-2b52383df767",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "2aaec29752786353e6966237b4d096ea1e9c27b4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 15633582,
+              "id": "Q15633582"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q33120867$c4f3608a-4939-ef17-91c5-36eb26d2676a",
+        "rank": "normal"
+      }
+    ]
+  }
+}

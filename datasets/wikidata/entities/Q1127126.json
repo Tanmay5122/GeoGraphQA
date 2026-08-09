@@ -1,0 +1,734 @@
+{
+  "type": "item",
+  "id": "Q1127126",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "military alliance"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "alliance between different states with the purpose to cooperate militarily"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "pact"
+      }
+    ]
+  },
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "e13c43a6a5e9741c0a56e4d490f68e025a4a2719",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 878249,
+              "id": "Q878249"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1127126$c6fc00f2-4db0-f337-fdf2-994d02736e93",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "58619386479213c58bea26b97def1b05942c9243",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 17149090,
+              "id": "Q17149090"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1127126$da3cbc15-4060-abf4-3ffe-8cc346ec8d41",
+        "rank": "normal"
+      }
+    ],
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "2d7d6affaaf0c2dd823ccb6783ba9bab459603f4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 7138883,
+              "id": "Q7138883"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1127126$14F76513-8C46-4CEE-B633-4CC6BA803E95",
+        "rank": "normal"
+      }
+    ],
+    "P227": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P227",
+          "hash": "a62943f8072b50493991870581496cf6ce685663",
+          "datavalue": {
+            "value": "4069715-0",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "58b4123cbfadaf1b72d0837e921ca04647623423",
+              "datavalue": {
+                "value": "Bündnis",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q1127126$03130963-734A-463D-9586-9694101625FE",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "9a24f7c0208b05d6be97077d855671d1dfdbc0dd",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 48183,
+                      "id": "Q48183"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143"
+            ]
+          }
+        ]
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "d34c998c1ec74e884323cf9bfc132706b563ed05",
+          "datavalue": {
+            "value": "Military alliances",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q1127126$3E1AA53F-B727-4F11-A959-45E3A9BB28DE",
+        "rank": "normal"
+      }
+    ],
+    "P3827": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3827",
+          "hash": "3f79c76a532623654551f2c9698a7f43a15c7653",
+          "datavalue": {
+            "value": "military-alliances",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$53D8DFFC-9C1C-4924-874C-8289E86D2DCF",
+        "rank": "normal"
+      }
+    ],
+    "P2347": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2347",
+          "hash": "ae1b034be75b77e512e63f80f77319b939e9e614",
+          "datavalue": {
+            "value": "8820",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P14457": [
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "79c5b9f04f95bbe551180a5446275ac4221fe114",
+              "datavalue": {
+                "value": {
+                  "text": "militärallianser",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "a615bf8d9971642dcae38140a87c8c9a513d22a4",
+              "datavalue": {
+                "value": {
+                  "text": "soalddátlihtut",
+                  "language": "se"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "0e70822f50c3abf686b85bc1f7d6f03bb1f413eb",
+              "datavalue": {
+                "value": {
+                  "text": "sotilasliitot",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "dbc60df833a414d6b7263312a635105be4ce4795",
+              "datavalue": {
+                "value": {
+                  "text": "military alliances",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P14458": [
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "9ab8cb695f43eda0f228c235b63aac9fcbad7bc3",
+              "datavalue": {
+                "value": {
+                  "text": "militärpakter",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P14457",
+          "P14458"
+        ],
+        "id": "Q1127126$DC16D78C-C6CD-4028-A88D-F4FBE274706E",
+        "rank": "normal"
+      }
+    ],
+    "P4613": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P4613",
+          "hash": "2b95ad1aafc3f3e03c23a7217f90eddc8b1a2acc",
+          "datavalue": {
+            "value": "27386",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$8B9C28D2-0A9E-4E01-B6C3-096791A6AA71",
+        "rank": "normal"
+      }
+    ],
+    "P2671": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2671",
+          "hash": "2eb92995b46a914685e2c94e989a72a660dc1c03",
+          "datavalue": {
+            "value": "/g/120mbqhh",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$3DBA1B3F-8450-474F-AA18-CA8B922C636C",
+        "rank": "normal"
+      }
+    ],
+    "P4527": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P4527",
+          "hash": "d97df256cdc7d2ee494ca1e079e7bc9cd829ba01",
+          "datavalue": {
+            "value": "92016",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "ab4632cca7aaca08f7fe6f4cc96376a7af28441d",
+              "datavalue": {
+                "value": "Military alliances",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q1127126$0B7FAC05-AE52-49BF-9E9B-299BAC66B6E0",
+        "rank": "normal"
+      }
+    ],
+    "P2354": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2354",
+          "hash": "48a7261258ee43c35baeca5ac941dde775eea785",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 13755436,
+              "id": "Q13755436"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1127126$6e3d0840-42db-0306-7fd5-44b11168b672",
+        "rank": "normal"
+      }
+    ],
+    "P691": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P691",
+          "hash": "f4654ff26d3f114c728c9729645cf9a89bad7e11",
+          "datavalue": {
+            "value": "ph560533",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "68d5fe084b71a00de4ba902bb5a6d793c4d993f9",
+              "datavalue": {
+                "value": "vojenské aliance",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q1127126$CAE387A1-5283-4672-8B54-F55C7EDF08A0",
+        "rank": "normal"
+      }
+    ],
+    "P7870": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7870",
+          "hash": "ef47915b7634d23a9493640c09e961b9eb3141bf",
+          "datavalue": {
+            "value": "67466",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$5DABEDF3-518D-43D2-901D-83568C9E8DCC",
+        "rank": "normal"
+      }
+    ],
+    "P1343": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1343",
+          "hash": "1e87e0f7d2db06ab0ef5ccabd7c6275641f36553",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 867541,
+              "id": "Q867541"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P805": [
+            {
+              "snaktype": "value",
+              "property": "P805",
+              "hash": "43a26263359d8753ce4860939d8f1e04192cb423",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 84654270,
+                  "id": "Q84654270"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P805"
+        ],
+        "id": "Q1127126$5FA18309-EAD5-441E-9C3C-6ECD621FE76D",
+        "rank": "normal"
+      }
+    ],
+    "P2924": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2924",
+          "hash": "14cb261970b79581bf2c73a560a327dea5cfc42a",
+          "datavalue": {
+            "value": "4245627",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$F5F6C7C7-DDF0-45DB-8A10-9BBC50BCC98B",
+        "rank": "normal"
+      }
+    ],
+    "P3911": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3911",
+          "hash": "36ffdbabadf728580b4d1b292bff52bfef076feb",
+          "datavalue": {
+            "value": "16437-2",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P4390": [
+            {
+              "snaktype": "value",
+              "property": "P4390",
+              "hash": "1a4df62914ea9afca349bd5fb5d8efd5832d83fa",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 39893449,
+                  "id": "Q39893449"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P4390"
+        ],
+        "id": "Q1127126$8B8D334D-A9C3-4931-80DF-720FD7718A99",
+        "rank": "normal"
+      }
+    ],
+    "P460": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P460",
+          "hash": "1cccffb04562d7ff8391f85d7daea9880c6a81d1",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 100906234,
+              "id": "Q100906234"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1127126$1fe966a4-4a68-3416-b3f6-505d46f48d75",
+        "rank": "normal"
+      }
+    ],
+    "P1889": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "8aad9a285849729f8ce03de379e8cd95b2fb33da",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 104840560,
+              "id": "Q104840560"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1127126$d2a3de33-414e-e7ed-4b1a-e4d184cbbfdd",
+        "rank": "normal"
+      }
+    ],
+    "P12596": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P12596",
+          "hash": "791c92602de39a4ac504df55392edc8bf4623158",
+          "datavalue": {
+            "value": "106835",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$52734D9F-25A9-491A-B1CD-26CFAE25E86D",
+        "rank": "normal"
+      }
+    ],
+    "P10565": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10565",
+          "hash": "15b8ad645b1c1d1f554ba2796823d8ecfcc74a9b",
+          "datavalue": {
+            "value": "166281",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$E1178A5E-9AE9-44F5-992F-689ADD4671DA",
+        "rank": "normal"
+      }
+    ],
+    "P7666": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7666",
+          "hash": "a2c16aa846b069e2f7800e63e8cac248883eb3c9",
+          "datavalue": {
+            "value": "karine-politine-sajunga",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "6cb15c4a47643902b2d66ef1ad3070f1c5a16154",
+              "datavalue": {
+                "value": "karinė politinė sąjunga",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P50": [
+            {
+              "snaktype": "value",
+              "property": "P50",
+              "hash": "77cce5ab92bc9595fdd0088b1e1c490079c09230",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 16450580,
+                  "id": "Q16450580"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P50"
+        ],
+        "id": "Q1127126$207ad9e3-4b3d-b697-67d2-d9d901910e56",
+        "rank": "normal"
+      }
+    ],
+    "P8168": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8168",
+          "hash": "454d8b7f4a66b978aa53ea1f3c70624f4a748770",
+          "datavalue": {
+            "value": "Q452359",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$56FD5EA9-8E87-4747-96D1-571E15B29280",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "205cec87eb805862eba032251db5170eaaa49fc9",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "e4afc4ad60f2160201385d29d076e0794f815f1e",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 90405608,
+                      "id": "Q90405608"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "0a3bb137286f7a06f4ea2f543f29533c862174ca",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2024-12-10T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P13591": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P13591",
+          "hash": "645c5b5dbe800064f5b24bfc04e12a5f2dc71988",
+          "datavalue": {
+            "value": "concept/ee0bd79d-9df0-4d70-8d67-c2c39ced6ec6",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$F90B6CC4-1DF9-4481-9B59-1CA5ACD7763A",
+        "rank": "normal"
+      }
+    ],
+    "P9322": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P9322",
+          "hash": "27c19d5046a68670239d42ae19c080c07b542d87",
+          "datavalue": {
+            "value": "0329767-vojenske-aliance",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1127126$44126330-8A86-402D-984E-FD14D17B2981",
+        "rank": "normal"
+      }
+    ]
+  }
+}

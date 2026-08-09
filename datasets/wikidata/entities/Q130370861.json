@@ -1,0 +1,83 @@
+{
+  "type": "item",
+  "id": "Q130370861",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "law, advocacy and politics"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "activity of nonprofit-organizations"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "c53ee062b66e6d95d33fb2a8e6d580da26aed0a0",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 268592,
+              "id": "Q268592"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q130370861$68641442-4d8d-f388-1a74-65438a058246",
+        "rank": "normal"
+      }
+    ],
+    "P12574": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P12574",
+          "hash": "ac912012ef1d19c50a89f01ed60328c0771213ba",
+          "datavalue": {
+            "value": "7",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q130370861$cf1b4368-4d30-269a-6dd8-6f9f5bb5f9d4",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5cf43bbaf6caa2b2beb7cc8423f1a882dbfd767f",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "676e9c83605495887597cf61cfbcab021e6d2fce",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 124022726,
+                      "id": "Q124022726"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

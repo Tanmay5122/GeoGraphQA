@@ -1,0 +1,167 @@
+{
+  "type": "item",
+  "id": "Q100906234",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "multinational military coalition"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "coalition of military forces of several countries for a common goal, potentially dupe of Q1127126"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "multinational coalition"
+      },
+      {
+        "language": "en",
+        "value": "international military coalition"
+      }
+    ]
+  },
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "aa56a2a6469e0c8a2cc4a3d4c779032fe5a2c5fb",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 124964,
+              "id": "Q124964"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q100906234$eec4fd4f-4be7-e2fa-6b2a-671f077198d5",
+        "rank": "normal"
+      }
+    ],
+    "P527": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "213874d6586aed03f0133ce240f06c3e4b1d16de",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 106036398,
+              "id": "Q106036398"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q100906234$f4e340e7-4c58-9e94-818d-f83b5b92db1a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "d9e1fd1e0abca36ad81a7c643e76398b806d49fb",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 11430650,
+              "id": "Q11430650"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q100906234$4f31aa89-41f7-ec85-4827-c39802f262bf",
+        "rank": "normal"
+      }
+    ],
+    "P691": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P691",
+          "hash": "9e70f42dea37c87b6f5ce243ba2b1db5582cad86",
+          "datavalue": {
+            "value": "ph828703",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "af8b5601a309fbe935b14eab2c60ee55bad162fd",
+              "datavalue": {
+                "value": "vojenské koalice",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q100906234$BE3285F9-9E40-48F1-A4EF-9BF758FCAF5C",
+        "rank": "normal"
+      }
+    ],
+    "P1382": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1382",
+          "hash": "07cb7858ccf20c7b289a33962be0ed7be6f56102",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 123484473,
+              "id": "Q123484473"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q100906234$245e3db1-43c1-aecb-00e5-d55a0ef84b1a",
+        "rank": "normal"
+      }
+    ],
+    "P460": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P460",
+          "hash": "30eb7c582ef4ba93716853541eb37a0d2d8cc0bd",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1127126,
+              "id": "Q1127126"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q100906234$07163565-4858-335e-2f75-5876d1d8f80e",
+        "rank": "normal"
+      }
+    ]
+  }
+}

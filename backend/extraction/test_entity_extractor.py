@@ -1,6 +1,6 @@
 from backend.data_collection.storage.article_storage import ArticleStorage
 from backend.extraction.entity_extractor import EntityExtractor
-from backend.graph.entity_normalizer import EntityNormalizer
+from backend.extraction.entity_normalizer import EntityNormalizer
 
 
 storage = ArticleStorage()

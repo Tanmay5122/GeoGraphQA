@@ -1,0 +1,61 @@
+{
+  "type": "item",
+  "id": "Q125855456",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "statistical territorial entity of India"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "a unit of the Indian census"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "82d258d41a2d4804e71b7e8aecf700eb82d26d3c",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 15042037,
+              "id": "Q15042037"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q125855456$914a2553-451d-c272-8189-b824585de60e",
+        "rank": "normal"
+      }
+    ],
+    "P17": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P17",
+          "hash": "18fb076bdc1c07e578546d1670ba193b768531ac",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 668,
+              "id": "Q668"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q125855456$44145ebe-4a03-c801-589e-ea157ff8914a",
+        "rank": "normal"
+      }
+    ]
+  }
+}

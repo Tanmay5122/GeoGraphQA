@@ -1,0 +1,641 @@
+{
+  "type": "item",
+  "id": "Q8560886",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "New Delhi district"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "district of Delhi in India"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "District of New Delhi"
+      },
+      {
+        "language": "en",
+        "value": "New Delhi"
+      },
+      {
+        "language": "en",
+        "value": "New Delhi (district)"
+      }
+    ]
+  },
+  "claims": {
+    "P17": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P17",
+          "hash": "18fb076bdc1c07e578546d1670ba193b768531ac",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 668,
+              "id": "Q668"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "q8560886$5FEE8436-0CE5-40FE-A02A-EF2071C5EE1B",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "c456dc5cd2117249948c288206ff3f8b1bf574f0",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 8449,
+                      "id": "Q8449"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143"
+            ]
+          }
+        ]
+      }
+    ],
+    "P625": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P625",
+          "hash": "9dcb0c802d2a7890f7f320a98dcf628872616052",
+          "datavalue": {
+            "value": {
+              "latitude": 28.5625,
+              "longitude": 77.1525,
+              "altitude": null,
+              "precision": 0.0002777777777777778,
+              "globe": "http://www.wikidata.org/entity/Q2"
+            },
+            "type": "globecoordinate"
+          },
+          "datatype": "globe-coordinate"
+        },
+        "type": "statement",
+        "id": "Q8560886$F8B21C21-96F4-4E6C-A90F-254C986ACFAB",
+        "rank": "normal"
+      }
+    ],
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "641ac86bb951ed84df7eda9ed6acf1cd15b24b66",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1149652,
+              "id": "Q1149652"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$138B371E-90AC-4283-83F6-C9206622CBAB",
+        "rank": "normal"
+      }
+    ],
+    "P856": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P856",
+          "hash": "abdefed92a5e96201c875fcf381908083504acf7",
+          "datavalue": {
+            "value": "http://www.delhi.gov.in/wps/wcm/connect/DoIT_DCNewDelhi/deputy+commissioner+new+delhi/home",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "id": "Q8560886$6CEABD82-2903-49E0-8014-2FAF1246A950",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "f20be15903adba954c926bb718dd1324ecea88ce",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "dd56ad2862a901ee6f44e0266bde6d18056b7d0d",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 181163,
+                      "id": "Q181163"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143"
+            ]
+          }
+        ]
+      }
+    ],
+    "P1566": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1566",
+          "hash": "a7fdfd5958c831bb4b175b443f7780e14596018a",
+          "datavalue": {
+            "value": "8347332",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$31825A61-37F6-4343-8762-C1825C0E3C31",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "43a0088c51fd85e5a85d1b46412c3a635e6d4edc",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "d8fbf8671e3c630db61bfac691068cfb6857f243",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 837615,
+                      "id": "Q837615"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143"
+            ]
+          }
+        ]
+      }
+    ],
+    "P6766": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P6766",
+          "hash": "11eb5fa5e35f94150a4db6b850a953b5acf60149",
+          "datavalue": {
+            "value": "890511421",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$F9D3D97E-76F7-4581-863D-425F9082A3A8",
+        "rank": "normal"
+      }
+    ],
+    "P2671": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2671",
+          "hash": "eea37b4f0492b471729ba6919350ba971b988910",
+          "datavalue": {
+            "value": "/g/121qgck1",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$D3B8AF99-B97B-42A9-8767-83311585EA79",
+        "rank": "normal"
+      }
+    ],
+    "P131": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P131",
+          "hash": "5e0ee81fc8b15e04460c71a11a3471c07aac20bf",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 65084837,
+              "id": "Q65084837"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$6849966D-0B46-42B1-AD8D-9D0B6C943E3F",
+        "rank": "normal"
+      }
+    ],
+    "P1889": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "980d53b3626094b1755a84a5d64d67e2c965f3d4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 987,
+              "id": "Q987"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$16822AE8-5ACB-4399-A38C-E93B8647F2B9",
+        "rank": "normal"
+      }
+    ],
+    "P402": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P402",
+          "hash": "84d419924b66ce57348574ee2983487b4a7059f6",
+          "datavalue": {
+            "value": "2763541",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$0B118A09-2A7F-40CB-8EDE-65E14F5ACF35",
+        "rank": "normal"
+      }
+    ],
+    "P5578": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5578",
+          "hash": "832fcd9eb78cf1f7901ffcb883337e1a43280fb4",
+          "datavalue": {
+            "value": "094",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$C9C497CA-A604-47E9-9565-7DE5141D89B7",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "39d2a375ed676c870707a445f39d925b5f59f29a",
+          "datavalue": {
+            "value": "New Delhi district",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q8560886$a1d443fd-a513-45db-b54b-e2678ea226f6",
+        "rank": "normal"
+      }
+    ],
+    "P1813": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "9c192ac680705b8b2efee884e2b13753b23dbf1a",
+          "datavalue": {
+            "value": {
+              "text": "NDL",
+              "language": "en"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q8560886$992ADA9C-4A64-46F9-8A78-74DEF6634B3A",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "e37b63cb97c56c562ffc8a2f0ee1313e6f23adda",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "834c69b5f15812f66a6df14f6237b99d39d8f7c4",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 13011949,
+                      "id": "Q13011949"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "131ee2e34dcdbb326f4cc3f4c1841fe30a2ff7d3",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 8673345,
+              "id": "Q8673345"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$a6b51974-4a5b-5efc-f75c-21097ce2cfcb",
+        "rank": "normal"
+      }
+    ],
+    "P12746": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P12746",
+          "hash": "85b3befcd632d7b7cf4ac10d2bcc67dedd6e8d12",
+          "datavalue": {
+            "value": "79",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$05C7E204-28ED-4C5A-BA6B-FADB1D6AB20F",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "d7370d53dcd37bd0b8a8a682c07671988952bd6b",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "745bbbf201ce14822d9b11d122a7e1077e26b89a",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 125923171,
+                      "id": "Q125923171"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P10730": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10730",
+          "hash": "b3b5a42db5a1bc049f5ab1242baf0ce652f0b6b7",
+          "datavalue": {
+            "value": "wikidataId/Q987",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q8560886$67AA376A-6192-4930-A572-1FDF74210BD9",
+        "rank": "normal"
+      }
+    ],
+    "P36": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P36",
+          "hash": "c3d26bb09ec5cc1ef7122e9f7212c0594cc8b1ec",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 987,
+              "id": "Q987"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$9D1869B2-D12E-4D1D-83BA-AB9DFDE01268",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4ed0a55d0051c54f200e0945eb66595cf6d26d30",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 328,
+                      "id": "Q328"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P4656": [
+                {
+                  "snaktype": "value",
+                  "property": "P4656",
+                  "hash": "574261036942a8532e4b1fd9c67c95ed657faafc",
+                  "datavalue": {
+                    "value": "https://en.wikipedia.org/w/index.php?title=New_Delhi_district&oldid=1313130596",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143",
+              "P4656"
+            ]
+          }
+        ]
+      }
+    ],
+    "P47": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P47",
+          "hash": "51cfdd064ff8010efdafe82e3cc5a756a41c11fe",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 107941,
+              "id": "Q107941"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$127e890e-4c57-521e-4fe2-f2720e3b4971",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P47",
+          "hash": "eea59699872702903cb8855561747d69c889d005",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 140721912,
+              "id": "Q140721912"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$3bd9cd94-4980-ec98-1ad0-ee09c36cc266",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P47",
+          "hash": "afcb340fe0b48b33b85b4ea8d86788b7db049537",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 25553535,
+              "id": "Q25553535"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$eb101b0a-4f4b-b28d-397b-23577b23d4ea",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P47",
+          "hash": "338b956b09b8f9a376d5005895238367a954e65e",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 2061938,
+              "id": "Q2061938"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$8cfb0fd5-4d81-79e6-aeeb-1aba5bcca32f",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P47",
+          "hash": "c775715c97f02d5e8a903c962abacb05863d8c15",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 2379189,
+              "id": "Q2379189"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$bf0760d6-4907-ae3e-2ced-01bcd4b143cd",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P47",
+          "hash": "bb365095484a834fc9d3b7f5d9652d47cc943bdf",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 549807,
+              "id": "Q549807"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q8560886$b802bb0b-4caa-1131-5605-50dcb70f8325",
+        "rank": "normal"
+      }
+    ]
+  }
+}

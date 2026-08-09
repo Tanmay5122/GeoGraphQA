@@ -1,0 +1,118 @@
+{
+  "type": "item",
+  "id": "Q124673697",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "rail transport station"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "station used in rail transport"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "091465d25edf59640a16bd12267f451d82133c37",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 12819564,
+              "id": "Q12819564"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P921": [
+            {
+              "snaktype": "value",
+              "property": "P921",
+              "hash": "dfd60d0d2b6a977d6636089a0020d587ce3db693",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 3565868,
+                  "id": "Q3565868"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P921"
+        ],
+        "id": "Q124673697$1c88e3a2-4a46-566f-e8eb-93c2dd603342",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "17d017beeee2d91dc73d3d43c1406d371fc1659d",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1311670,
+              "id": "Q1311670"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q124673697$e0ee1879-49bc-7fb0-1e12-9b6c0cb32a2c",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "cac159ecf017d62f980a80a0e472594d76dede47",
+          "datavalue": {
+            "value": "Rail transport stations",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q124673697$d4f9638b-46d1-2ba0-7cb6-c697e7211495",
+        "rank": "normal"
+      }
+    ],
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "e2b88cb84dc82001d404e161bf0bf9c99ef6b53b",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 11668217,
+              "id": "Q11668217"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q124673697$8024B018-F989-4DCB-B88F-F12E604971D6",
+        "rank": "normal"
+      }
+    ]
+  }
+}

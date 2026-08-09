@@ -1,0 +1,812 @@
+{
+  "type": "item",
+  "id": "Q7210356",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "political organization"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "group involved with politics"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "political group"
+      },
+      {
+        "language": "en",
+        "value": "organization in politics"
+      },
+      {
+        "language": "en",
+        "value": "organization (politics)"
+      },
+      {
+        "language": "en",
+        "value": "political organisation"
+      }
+    ]
+  },
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "70336113826d7017d5e5fc2be15e4362ea9445b7",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 43229,
+              "id": "Q43229"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "q7210356$1b4e9942-40b5-38fa-efe1-9b2740286a72",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "f7cd713fa6f8f55c584c3f270fc96353348c62da",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 130370861,
+              "id": "Q130370861"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2241": [
+            {
+              "snaktype": "value",
+              "property": "P2241",
+              "hash": "f9aeed8b7bc10ff3547bf93434b92ac40ab8e7c8",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 14946528,
+                  "id": "Q14946528"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2241"
+        ],
+        "id": "Q7210356$9ef8d135-4c1a-0d4f-f6ec-1ab0717de057",
+        "rank": "deprecated",
+        "references": [
+          {
+            "hash": "5cf43bbaf6caa2b2beb7cc8423f1a882dbfd767f",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "676e9c83605495887597cf61cfbcab021e6d2fce",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 124022726,
+                      "id": "Q124022726"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "4a77354100431b8c42d371585a4ce4eefebd0114",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 7192487,
+              "id": "Q7192487"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q7210356$ec788f7c-4fd5-915c-1ad4-4bfcba1b602b",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "cb6cddc3742ede902b3c42aff3dd88ec2e434912",
+          "datavalue": {
+            "value": "Political organizations",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q7210356$753f293f-47cb-ae5f-6608-bcc9e1083015",
+        "rank": "normal"
+      }
+    ],
+    "P3827": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3827",
+          "hash": "f78a55920cdbb1294b83bdbfee998932e82b85ea",
+          "datavalue": {
+            "value": "political-organizations",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q7210356$647C4E6B-B569-4374-B318-B92B9CE9480F",
+        "rank": "normal"
+      }
+    ],
+    "P1424": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1424",
+          "hash": "a5e85bbc08d98e70efd3a510a238f10dd4b75758",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 13575060,
+              "id": "Q13575060"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q7210356$04390adf-41d1-f207-1b88-c97ac0f92e7c",
+        "rank": "normal"
+      }
+    ],
+    "P361": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P361",
+          "hash": "e3cc18a09d1ca3b7f6acf2d09d310736178bb6e4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 7163,
+              "id": "Q7163"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q7210356$0bc24de3-49e4-ad74-631d-6242c9b72eb9",
+        "rank": "normal"
+      }
+    ],
+    "P8408": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8408",
+          "hash": "b086f0503887024e7cd52f8a356a01eb9603ee33",
+          "datavalue": {
+            "value": "PoliticalOrganization",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q7210356$C10B9512-DCD4-4155-9FA2-A531F48F42C8",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "9a681f9dd95c90224547c404e11295f4f7dcf54e",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "9d5780dddffa8746637a9929a936ab6b0f601e24",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 64139102,
+                      "id": "Q64139102"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "622a5a27fa5b25e7e7984974e9db494cf8460990",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2020-07-09T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P646": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P646",
+          "hash": "f3114258653e101acfb133e5a20c0fc07507c8ab",
+          "datavalue": {
+            "value": "/m/03vz3g",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q7210356$069A43EC-AAD2-4CB3-AAD6-C2F54F556CBF",
+        "rank": "normal"
+      }
+    ],
+    "P2347": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2347",
+          "hash": "8cf575be6ca97e62a33fe6a34915478036cb23ed",
+          "datavalue": {
+            "value": "829",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P14457": [
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "0aa9afdb92e8f5fb54fb8409e0e5ebac968583a8",
+              "datavalue": {
+                "value": {
+                  "text": "political organisations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "6449d5587efd7e13feeaa720930d735781060d96",
+              "datavalue": {
+                "value": {
+                  "text": "politiska organisationer",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "fa9e7eac4f2335de91836e2a8a24e5ba7bc7aa2e",
+              "datavalue": {
+                "value": {
+                  "text": "poliittiset järjestöt",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "04e20d7c8b0dc7b37776dd931f231bcd814562d0",
+              "datavalue": {
+                "value": {
+                  "text": "politihkalaš searvvit",
+                  "language": "se"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P14458": [
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "94985d5769468095bd76d76c8baa680e55fc267e",
+              "datavalue": {
+                "value": {
+                  "text": "political organizations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P14457",
+          "P14458"
+        ],
+        "id": "Q7210356$3B5D3F36-B4E3-440D-B71B-4C190CFE38B3",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "e567ca66a463b3a38d722c95fea83df88e2e7397",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "7133f11674741f52cadaae6029068fad9cbb52e3",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 89345680,
+                      "id": "Q89345680"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "5381f6a336d59879e729785fbf331e55f3e7e1c3",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2021-11-26T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P11012": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P11012",
+          "hash": "7a3bcaa56243d569a5fb06140b60d2fd73d481c5",
+          "datavalue": {
+            "value": "Q250",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q7210356$05B62262-1E1C-41D0-B55F-D1D028B5BF79",
+        "rank": "normal"
+      }
+    ],
+    "P10565": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10565",
+          "hash": "65da781706326cc5d5f3213afdcd09ab84178ff9",
+          "datavalue": {
+            "value": "182369",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q7210356$76F32DC3-0EB0-4468-A57F-5D5D2FAD6193",
+        "rank": "normal"
+      }
+    ],
+    "P1963": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "69c98c43c52f0ecf650878d689d0687fd318ec02",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 1142,
+              "id": "P1142"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q7210356$a2652ba2-4ffa-fd9b-d835-77ccd1620dc8",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "dfdcf65082e90ef5a8fcadf409c9bb0757d834d2",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 1387,
+              "id": "P1387"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q7210356$b37c719b-4dd5-bca4-dbe7-ce0db1b87450",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "0bdca0fe58e3e53dfb9e6ba7f7ebdcde9f715173",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 3712,
+              "id": "P3712"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q7210356$ec2dcc3f-46a5-2c99-6e5a-37984fdf438a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "1c4c5227f9506f36e795dd58cd62956da5051336",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 5004,
+              "id": "P5004"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q7210356$5ee0af18-4ac2-44b4-b0cf-6c69e55da6a3",
+        "rank": "normal"
+      }
+    ],
+    "P349": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P349",
+          "hash": "405454f10cb54814d8e448735f8637c222a82b5d",
+          "datavalue": {
+            "value": "00575890",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "d493d785c20892e04e02f2dfc81a314ab28d865e",
+              "datavalue": {
+                "value": "政治団体",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q7210356$5435cb90-4d74-4267-4f43-5ca185482f1d",
+        "rank": "normal"
+      }
+    ],
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "e4995aa999dc831ce32dd06deb5ccb73431f6b09",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 17197366,
+              "id": "Q17197366"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q7210356$92988900-4b81-367c-5868-2191b0ebb62a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "c53ee062b66e6d95d33fb2a8e6d580da26aed0a0",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 268592,
+              "id": "Q268592"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q7210356$f53a3655-43b6-543c-ffda-041d9f53ba51",
+        "rank": "normal"
+      }
+    ],
+    "P12574": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P12574",
+          "hash": "fbe338d1dd4ea7050a4ac7000f1f2139bbfe078f",
+          "datavalue": {
+            "value": "7 300",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q7210356$010c1163-4604-3982-4008-8b273ff13c52",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5cf43bbaf6caa2b2beb7cc8423f1a882dbfd767f",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "676e9c83605495887597cf61cfbcab021e6d2fce",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 124022726,
+                      "id": "Q124022726"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P12749": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P12749",
+          "hash": "a5bcd5d09136f7ce56fe1b9a4d858e66f4487919",
+          "datavalue": {
+            "value": "Q133583",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q7210356$B15D908E-61CE-44FD-B241-E3D9A619DF8B",
+        "rank": "normal"
+      }
+    ],
+    "P9868": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P9868",
+          "hash": "4b2bff71258fe550a15f86d8ddea545d8f87d4b9",
+          "datavalue": {
+            "value": "15966",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2241": [
+            {
+              "snaktype": "value",
+              "property": "P2241",
+              "hash": "85c343e3c4be98b58f426c9f80397fcdfc6066cb",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 67932942,
+                  "id": "Q67932942"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2241"
+        ],
+        "id": "Q7210356$7df68f5d-41ee-222d-04d7-8e4d043dd53d",
+        "rank": "deprecated"
+      }
+    ],
+    "P2671": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2671",
+          "hash": "5d0d1a3638f2f963365c1e8abd77f57d7421567e",
+          "datavalue": {
+            "value": "/g/120ky_k3",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "88107c96185b8d452eb145c7269ea5e5bf817808",
+              "datavalue": {
+                "value": "Organização política",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q7210356$31fd1e50-454d-245f-a511-e03fd77c8f35",
+        "rank": "normal"
+      }
+    ],
+    "P14541": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P14541",
+          "hash": "d7ceba1bb30c51b9208bff589fb4a81aeec032c4",
+          "datavalue": {
+            "value": "20VmIk",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "84efd4daba30397aa63828ebfc26d0d36b97d30a",
+              "datavalue": {
+                "value": "政治组织",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P5017": [
+            {
+              "snaktype": "value",
+              "property": "P5017",
+              "hash": "4102f68ef6a3e38f38a98753d6cc1bfbff5c97c5",
+              "datavalue": {
+                "value": {
+                  "time": "+2022-01-20T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P5017"
+        ],
+        "id": "Q7210356$3272DBFA-C723-4609-9E9C-D1CBCB7EE332",
+        "rank": "normal"
+      }
+    ]
+  }
+}

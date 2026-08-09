@@ -1,0 +1,178 @@
+{
+  "type": "item",
+  "id": "Q2365748",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "administrative territorial entity of India"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "subnational administrative units of India"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "d3f8953cdcdb128c3eecc9aa9ecc45c0f3a34f24",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 6976307,
+              "id": "Q6976307"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q2365748$f2e721fc-4205-ef5b-b8e4-276b0435f103",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "f9d513e37af0eb1851bb9ab1f8028968e62991ea",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 9166506,
+              "id": "Q9166506"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q2365748$85d5926a-4993-5d59-d0cc-f5e085cf5c78",
+        "rank": "normal"
+      }
+    ],
+    "P17": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P17",
+          "hash": "18fb076bdc1c07e578546d1670ba193b768531ac",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 668,
+              "id": "Q668"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "q2365748$e391890a-4f55-5fab-b75f-392223553001",
+        "rank": "normal"
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "0ca31f02dfc812146005a1c6439f44f470cc27a2",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 3268571,
+              "id": "Q3268571"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q2365748$481cf255-43c6-4c89-0b75-f1843e88b30b",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "557672e392de895f4234deff83c74506cd110615",
+          "datavalue": {
+            "value": "Subdivisions of India",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q2365748$5E42DFBB-51C2-4583-B24C-5E5389B48F88",
+        "rank": "normal"
+      }
+    ],
+    "P2581": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2581",
+          "hash": "3d74a11b62d743440f89d680efeae937c5b8d07e",
+          "datavalue": {
+            "value": "03125745n",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q2365748$2BBA2C38-EC15-46E6-827A-541A4A2736A0",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "248ac337a217a5f5eed7139a82a4e60931611af0",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "25b816aab41db18565946259c950aed6de05dd1e",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 4837690,
+                      "id": "Q4837690"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P646": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P646",
+          "hash": "bc45a86e6a71e9be0f45ead50724237eb9848fd7",
+          "datavalue": {
+            "value": "/m/0bbps8",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q2365748$2D7FC006-4650-408A-A0A8-3E61F0325977",
+        "rank": "normal"
+      }
+    ]
+  }
+}

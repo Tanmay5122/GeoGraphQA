@@ -1,249 +1,142 @@
 from __future__ import annotations
 
-from backend.wikidata.wikidata_client import WikidataClient
+"""
+GeoGraphQA Cached Wikidata Ontology Resolver.
+
+Uses:
+- CachedWikidataClient
+- OntologyCache
+
+Only traverses Wikidata when a type is not already cached.
+"""
+
+from backend.wikidata.cached_client import CachedWikidataClient
+from backend.wikidata.ontology_cache import OntologyCache
 from backend.wikidata.wikidata_type_mapper import WikidataTypeMapper
 
 
 class WikidataOntologyResolver:
-    """
-    Resolves Wikidata entities into GeoGraphQA semantic types.
-
-    Strategy:
-        1. Inspect direct P31/P279 types.
-        2. If known GeoGraphQA types are found, return immediately.
-        3. Only traverse unknown ontology nodes when direct
-           classification fails.
-        4. Stop each traversal branch at the nearest known type.
-
-    This prevents broad ancestor types from contaminating
-    otherwise precise classifications.
-    """
 
     def __init__(
         self,
-        client: WikidataClient,
+        client: CachedWikidataClient | None = None,
+        ontology_cache: OntologyCache | None = None,
         max_depth: int = 2,
     ) -> None:
 
-        self.client = client
+        self.client = client or CachedWikidataClient()
+        self.cache = ontology_cache or OntologyCache()
         self.max_depth = max_depth
 
-        self._resolution_cache: dict[
-            str,
-            set[str],
-        ] = {}
-
-        self._parent_cache: dict[
-            str,
-            list[str],
-        ] = {}
+        self._parent_cache: dict[str, list[str]] = {}
 
     def resolve_types(
         self,
         wikidata_id: str,
     ) -> set[str]:
 
-        cached = self._resolution_cache.get(
-            wikidata_id
-        )
-
+        cached = self.cache.get(wikidata_id)
         if cached is not None:
             return cached
 
-        entity_types = self.client.get_types(
-            wikidata_id
+        entity_types = self.client.get_types(wikidata_id)
+
+        instance_of = entity_types.get("instance_of", [])
+        subclass_of = entity_types.get("subclass_of", [])
+
+        direct = WikidataTypeMapper.map_types(
+            instance_of,
+            subclass_of,
         )
 
-        instance_of = entity_types.get(
-            "instance_of",
-            [],
-        )
-
-        subclass_of = entity_types.get(
-            "subclass_of",
-            [],
-        )
-
-        # ==================================================
-        # STAGE 1 — DIRECT SEMANTIC CLASSIFICATION
-        # ==================================================
-
-        direct_types = (
-            WikidataTypeMapper.map_types(
-                instance_of,
-                subclass_of,
-            )
-        )
-
-        # If Wikidata already gives us useful semantic
-        # information, do NOT walk farther up the ontology.
-        if direct_types:
-
-            result = self._reduce_types(
-                direct_types
-            )
-
-            self._resolution_cache[
-                wikidata_id
-            ] = result
-
+        if direct:
+            result = self._reduce_types(direct)
+            self.cache.put(wikidata_id, result)
             return result
-
-        # ==================================================
-        # STAGE 2 — ONTOLOGY FALLBACK
-        # ==================================================
-
-        ontology_nodes = list(
-            dict.fromkeys(
-                instance_of
-                + subclass_of
-            )
-        )
 
         resolved: set[str] = set()
 
-        for node_id in ontology_nodes:
+        roots = list(dict.fromkeys(instance_of + subclass_of))
 
+        for node in roots:
             resolved.update(
-                self._traverse(
-                    node_id=node_id,
+                self._walk(
+                    node=node,
                     depth=0,
-                    path=set(),
+                    visited=set(),
                 )
             )
 
-        result = self._reduce_types(
-            resolved
-        )
+        resolved = self._reduce_types(resolved)
+        self.cache.put(wikidata_id, resolved)
+        return resolved
 
-        self._resolution_cache[
-            wikidata_id
-        ] = result
-
-        return result
-
-    def _traverse(
+    def _walk(
         self,
-        node_id: str,
+        *,
+        node: str,
         depth: int,
-        path: set[str],
+        visited: set[str],
     ) -> set[str]:
 
-        if depth > self.max_depth:
+        if depth > self.max_depth or node in visited:
             return set()
 
-        if node_id in path:
-            return set()
+        mapped = WikidataTypeMapper.TYPE_MAP.get(node)
+        if mapped:
+            return {mapped}
 
-        # ==================================================
-        # Known ontology root
-        # ==================================================
-
-        mapped_type = (
-            WikidataTypeMapper.TYPE_MAP.get(
-                node_id
-            )
-        )
-
-        if mapped_type:
-            return {mapped_type}
-
-        # Prevent cycles.
-        new_path = path | {node_id}
-
-        parents = self._get_parents(
-            node_id
-        )
+        visited = visited | {node}
 
         resolved: set[str] = set()
 
-        for parent_id in parents:
-
+        for parent in self._parents(node):
             resolved.update(
-                self._traverse(
-                    node_id=parent_id,
+                self._walk(
+                    node=parent,
                     depth=depth + 1,
-                    path=new_path,
+                    visited=visited,
                 )
             )
 
         return resolved
 
-    def _get_parents(
+    def _parents(
         self,
-        node_id: str,
+        node: str,
     ) -> list[str]:
 
-        cached = self._parent_cache.get(
-            node_id
-        )
-
+        cached = self._parent_cache.get(node)
         if cached is not None:
             return cached
 
-        entity_types = self.client.get_types(
-            node_id
+        types = self.client.get_types(node)
+
+        parents = (
+            types.get("subclass_of", [])
+            or types.get("instance_of", [])
         )
 
-        # For ontology traversal P279 is preferred.
-        #
-        # P31 is retained only as a fallback because some
-        # Wikidata ontology nodes are inconsistently modeled.
-        subclass_of = entity_types.get(
-            "subclass_of",
-            [],
-        )
+        parents = list(dict.fromkeys(parents))
 
-        instance_of = entity_types.get(
-            "instance_of",
-            [],
-        )
-
-        if subclass_of:
-            parents = subclass_of
-        else:
-            parents = instance_of
-
-        parents = list(
-            dict.fromkeys(parents)
-        )
-
-        self._parent_cache[
-            node_id
-        ] = parents
+        self._parent_cache[node] = parents
 
         return parents
 
     @staticmethod
     def _reduce_types(
-        types: set[str],
+        graph_types: set[str],
     ) -> set[str]:
-        """
-        Removes redundant broad types when a more specific
-        GeoGraphQA type is already available.
-        """
 
-        if not types:
-            return set()
+        graph_types = set(graph_types)
 
-        result = set(types)
+        if "COMPANY" in graph_types:
+            graph_types.discard("ORGANIZATION")
 
-        # COMPANY is more specific than ORGANIZATION.
-        if "COMPANY" in result:
-            result.discard(
-                "ORGANIZATION"
-            )
+        if "EMPIRE" in graph_types:
+            graph_types.discard("STATE")
 
-        # EMPIRE is more specific than STATE.
-        if "EMPIRE" in result:
-            result.discard(
-                "STATE"
-            )
+        if "KINGDOM" in graph_types:
+            graph_types.discard("STATE")
 
-        # KINGDOM is more specific than STATE.
-        if "KINGDOM" in result:
-            result.discard(
-                "STATE"
-            )
-
-        return result
+        return graph_types

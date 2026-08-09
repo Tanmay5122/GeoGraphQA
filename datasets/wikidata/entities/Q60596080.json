@@ -1,0 +1,219 @@
+{
+  "type": "item",
+  "id": "Q60596080",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "bionym"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "(proper) name of a living being"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "c1d6773c2d01e5a103e31b6cab2b629e9f8df8b3",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 147276,
+              "id": "Q147276"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q60596080$79d52dba-434d-44c8-b7f7-9f5f3bd8601e",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "f1003433d0d0f3321592b5928197649734d16ae3",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 82799,
+              "id": "Q82799"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q60596080$aa41881a-43fc-7a08-1230-2d0d4848ea09",
+        "rank": "normal"
+      }
+    ],
+    "P973": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P973",
+          "hash": "4a660ad05e2514f811a3cb7b7cec5ea8fd42c27a",
+          "datavalue": {
+            "value": "https://www.czechency.org/slovnik/BIONYMUM",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P407": [
+            {
+              "snaktype": "value",
+              "property": "P407",
+              "hash": "a2ffd1c88a23721a8fd7eeb8d02b7c7f4e60c0c9",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 9056,
+                  "id": "Q9056"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P407"
+        ],
+        "id": "Q60596080$843657c5-4107-1d50-80ac-14de56c310c4",
+        "rank": "normal"
+      }
+    ],
+    "P461": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P461",
+          "hash": "3a3007ee8d3448cdb567724f48e7c35a937806b4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 60595545,
+              "id": "Q60595545"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1013": [
+            {
+              "snaktype": "value",
+              "property": "P1013",
+              "hash": "899388821457b1601d87f49793552688fc0d8891",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 21075715,
+                  "id": "Q21075715"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1013"
+        ],
+        "id": "Q60596080$b11961ea-4354-c324-f9a6-d0144214fd05",
+        "rank": "normal"
+      }
+    ],
+    "P7276": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7276",
+          "hash": "bed1ffa1823cdb82022cc99bdf0bfa65ac9620ac",
+          "datavalue": {
+            "value": "BIONYMUM",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q60596080$770E2080-D06C-49E7-8CAE-5EDE58AC3805",
+        "rank": "normal"
+      }
+    ],
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "ab09c9b9f8352e0daef778e0f204afcb83542443",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 134599141,
+              "id": "Q134599141"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q60596080$3f3de81b-476e-fca1-0c69-c534d2df7805",
+        "rank": "normal"
+      }
+    ],
+    "P10476": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10476",
+          "hash": "11ddac3e4fd65094c95977469ed7b4d30e3b08a3",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 24229398,
+              "id": "Q24229398"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1552": [
+            {
+              "snaktype": "value",
+              "property": "P1552",
+              "hash": "cdb36831b8623145ddc526d0850b80004870f3e5",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 21075715,
+                  "id": "Q21075715"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1552"
+        ],
+        "id": "Q60596080$78625279-4457-5fec-fdc4-c00b646b26ae",
+        "rank": "normal"
+      }
+    ]
+  }
+}

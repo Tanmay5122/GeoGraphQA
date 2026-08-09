@@ -1,0 +1,80 @@
+{
+  "type": "item",
+  "id": "Q228332",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "entry point"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "generic term for places where passengers and goods get on and off public transport"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P1269": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1269",
+          "hash": "1f6fd5a585882a1188573240e81adff31af6300b",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 294362,
+              "id": "Q294362"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q228332$1baf2437-4018-4a48-1db7-180dc036d52a",
+        "rank": "normal"
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "1cf87672a0215d09a3d08a5dd0344637d2ae0328",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 13226383,
+              "id": "Q13226383"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q228332$655777fe-4877-5195-1fe5-90e14f0ca74b",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "67bf1bb6c98e4354bbb893f1114f25dd10edefde",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 618123,
+              "id": "Q618123"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q228332$f7637b6b-424e-6855-a16b-e2e1b3d8af88",
+        "rank": "normal"
+      }
+    ]
+  }
+}

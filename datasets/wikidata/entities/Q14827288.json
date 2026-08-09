@@ -1,0 +1,1041 @@
+{
+  "type": "item",
+  "id": "Q14827288",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wikimedia project"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "site or service hosted by the Wikimedia Foundation to serve the Wikimedia community"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "Wikimedia Foundation project"
+      },
+      {
+        "language": "en",
+        "value": "Wikimedia projects"
+      }
+    ]
+  },
+  "claims": {
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "1c00dd7cd501f7b575f9e5e8897cbd09b013fa86",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 6699774,
+              "id": "Q6699774"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$BF2AEE9D-0577-4E02-ADF3-6CCC7D9826DC",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "08be9f116c5c541d7fa461ad59ad559a42ffd6ed",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "56f99b6701feb379816767ae88bb77e0e74981b3",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 17985,
+                      "id": "Q17985"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143"
+            ]
+          }
+        ]
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "1492b1bc6b2d798f2874fbba901460f6a6d86d48",
+          "datavalue": {
+            "value": "Wikimedia Foundation projects",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q14827288$B59F6A9F-4C45-481F-AB2D-535B657FB4E8",
+        "rank": "normal"
+      }
+    ],
+    "P2738": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2738",
+          "hash": "4fa7d4837acece3e3ee87aa78037ef4527696ea4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 23766486,
+              "id": "Q23766486"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P11260": [
+            {
+              "snaktype": "value",
+              "property": "P11260",
+              "hash": "52291ca9e418f675f7098a0df9634e92be2b5353",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 33120876,
+                  "id": "Q33120876"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            {
+              "snaktype": "value",
+              "property": "P11260",
+              "hash": "32befefebaa73a638d110729ea77cdd190164481",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 33120885,
+                  "id": "Q33120885"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P11260"
+        ],
+        "id": "Q14827288$a5c6ae6d-4bc3-1a81-d435-9289c90e2f06",
+        "rank": "normal"
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "dd35c981763fee9e1b9d70ddedf8edb6ad8586e6",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 5155040,
+              "id": "Q5155040"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$5009ba9b-4e21-3d5e-eae6-cdeefe44365a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "c94b41667f61db49248a9bb232251711e5d5e46c",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 797769,
+              "id": "Q797769"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$1e5d36b0-4b05-b9d9-e2cc-18d76c97c1a5",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "741ccbc9430e5bb2a5b959eeaa4c1acee4efb41b",
+            "snaks": {
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "e03f3c1d442c26c59ccb590763bed18e35071eaf",
+                  "datavalue": {
+                    "value": "http://www.opensym.org/os2015/proceedings-files/p501-mueller-birn.pdf",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P854"
+            ]
+          }
+        ]
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "e7851003892af91ad6e6637a38e1a871191932fc",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 19967801,
+              "id": "Q19967801"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$1c14f027-4a4b-0a66-b062-d17aa706762d",
+        "rank": "normal"
+      }
+    ],
+    "P137": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P137",
+          "hash": "b9e2a24baf26e79191f48e2dfaeedda9b8eb111d",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 180,
+              "id": "Q180"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$a36f70f7-481b-adee-8cf6-b3fe52c0bd96",
+        "rank": "normal"
+      }
+    ],
+    "P2354": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2354",
+          "hash": "4edb9624ddc9c132a9252a515b5d57d8bf5f26a7",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1581901,
+              "id": "Q1581901"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$478c7d4e-42af-58c9-b71a-83fddd88ef8a",
+        "rank": "normal"
+      }
+    ],
+    "P527": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "972d9e8d05e41bdc50ddfef9cb997f96138d1370",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 15633582,
+              "id": "Q15633582"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$ad97668e-4c58-ee73-af2f-b30ef4c46bff",
+        "rank": "normal"
+      }
+    ],
+    "P935": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P935",
+          "hash": "aece4480c0a5f03cb5b1001ff5de843fb8bbe002",
+          "datavalue": {
+            "value": "Wikimedia project",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q14827288$672CCD8B-28A7-4927-A11B-EA45EA76D441",
+        "rank": "normal"
+      }
+    ],
+    "P7936": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7936",
+          "hash": "4000c4162a9e6d02c1aa07fe56ba00303628f40b",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1124860,
+              "id": "Q1124860"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$2456ec1b-4348-2cf6-fe63-f2d4d0d01aa4",
+        "rank": "normal"
+      }
+    ],
+    "P7101": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7101",
+          "hash": "a915645b84a1d8b6455bacc10f54fa7a6f940ef0",
+          "datavalue": {
+            "value": "https://foundation.wikimedia.org/wiki/Privacy_policy",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1476": [
+            {
+              "snaktype": "value",
+              "property": "P1476",
+              "hash": "b27cd7f203f4b9dd40583b8f536030e3d76b2718",
+              "datavalue": {
+                "value": {
+                  "text": "Privacy policy",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P407": [
+            {
+              "snaktype": "value",
+              "property": "P407",
+              "hash": "daf1c4fcb58181b02dff9cc89deb084004ddae4b",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1860,
+                  "id": "Q1860"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P5017": [
+            {
+              "snaktype": "value",
+              "property": "P5017",
+              "hash": "10e1eeb6d69e344aeb2bce25a9c03c17f8b710eb",
+              "datavalue": {
+                "value": {
+                  "time": "+2018-09-26T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1476",
+          "P407",
+          "P5017"
+        ],
+        "id": "Q14827288$fa4867a8-4454-dcc7-b5b6-d0a183c607e5",
+        "rank": "normal"
+      }
+    ],
+    "P7014": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7014",
+          "hash": "f4ac8b7aae5fbc8b916cf548d5ad322fe93e3fed",
+          "datavalue": {
+            "value": "https://foundation.wikimedia.org/wiki/Terms_of_Use",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1476": [
+            {
+              "snaktype": "value",
+              "property": "P1476",
+              "hash": "d7947788fec4904769fb9d784c0f7e1efbf2b4ae",
+              "datavalue": {
+                "value": {
+                  "text": "Terms of Use",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P407": [
+            {
+              "snaktype": "value",
+              "property": "P407",
+              "hash": "daf1c4fcb58181b02dff9cc89deb084004ddae4b",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1860,
+                  "id": "Q1860"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P7588": [
+            {
+              "snaktype": "value",
+              "property": "P7588",
+              "hash": "06ddee0d01dd0e461cace14d9f6e3b1e2b42492f",
+              "datavalue": {
+                "value": {
+                  "time": "+2014-06-16T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P1065": [
+            {
+              "snaktype": "value",
+              "property": "P1065",
+              "hash": "47564f24498c0315f83ae8317398482162776069",
+              "datavalue": {
+                "value": "https://web.archive.org/web/20200209151647/https://foundation.wikimedia.org/wiki/Terms_of_Use/en",
+                "type": "string"
+              },
+              "datatype": "url"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1476",
+          "P407",
+          "P7588",
+          "P1065"
+        ],
+        "id": "Q14827288$970205A0-0F06-4061-AD8F-365AFCC806C0",
+        "rank": "preferred"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7014",
+          "hash": "f962ce14b8c234af151a8efa526bc2ff1d516459",
+          "datavalue": {
+            "value": "https://foundation.wikimedia.org/w/index.php?title=Terms_of_Use&oldid=82013",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1476": [
+            {
+              "snaktype": "value",
+              "property": "P1476",
+              "hash": "d7947788fec4904769fb9d784c0f7e1efbf2b4ae",
+              "datavalue": {
+                "value": {
+                  "text": "Terms of Use",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P407": [
+            {
+              "snaktype": "value",
+              "property": "P407",
+              "hash": "daf1c4fcb58181b02dff9cc89deb084004ddae4b",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1860,
+                  "id": "Q1860"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P7588": [
+            {
+              "snaktype": "value",
+              "property": "P7588",
+              "hash": "ec5af1fb0a1f303b6b3b506ba929b78e9cf01ab1",
+              "datavalue": {
+                "value": {
+                  "time": "+2012-05-24T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P582": [
+            {
+              "snaktype": "value",
+              "property": "P582",
+              "hash": "1ed96eab98194750a04e79673a15834bb62f1397",
+              "datavalue": {
+                "value": {
+                  "time": "+2014-06-16T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P2241": [
+            {
+              "snaktype": "value",
+              "property": "P2241",
+              "hash": "67a8aae1ac7e86aa49ba9cefd06511ed11936c81",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 83371408,
+                  "id": "Q83371408"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P1065": [
+            {
+              "snaktype": "value",
+              "property": "P1065",
+              "hash": "61b004ee4272fc8577a109e4714aa802b891cb42",
+              "datavalue": {
+                "value": "https://web.archive.org/web/20200209152220/https://foundation.wikimedia.org/w/index.php?title=Terms_of_Use&oldid=82013",
+                "type": "string"
+              },
+              "datatype": "url"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1476",
+          "P407",
+          "P7588",
+          "P582",
+          "P2241",
+          "P1065"
+        ],
+        "id": "Q14827288$61636B71-5ACB-498F-B4E7-1B434743B989",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7014",
+          "hash": "351ffe4ee81a9e61e9dce1de417eb92901834795",
+          "datavalue": {
+            "value": "https://foundation.wikimedia.org/wiki/Terms_of_Use_(2009)",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1476": [
+            {
+              "snaktype": "value",
+              "property": "P1476",
+              "hash": "09b01952661b335cec0b8b5a7394905d1376f5d5",
+              "datavalue": {
+                "value": {
+                  "text": "Terms of Use (2009)",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P407": [
+            {
+              "snaktype": "value",
+              "property": "P407",
+              "hash": "daf1c4fcb58181b02dff9cc89deb084004ddae4b",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1860,
+                  "id": "Q1860"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P7588": [
+            {
+              "snaktype": "value",
+              "property": "P7588",
+              "hash": "b6957137f20667432190e6933cc597159ff69dd8",
+              "datavalue": {
+                "value": {
+                  "time": "+2009-00-00T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 9,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P582": [
+            {
+              "snaktype": "value",
+              "property": "P582",
+              "hash": "d5c323c39fb4441f858e956cf055966577528dca",
+              "datavalue": {
+                "value": {
+                  "time": "+2012-05-24T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P2241": [
+            {
+              "snaktype": "value",
+              "property": "P2241",
+              "hash": "67a8aae1ac7e86aa49ba9cefd06511ed11936c81",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 83371408,
+                  "id": "Q83371408"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P1065": [
+            {
+              "snaktype": "value",
+              "property": "P1065",
+              "hash": "6a94d465719878ab47f9ed052f939cca26b4c4ae",
+              "datavalue": {
+                "value": "https://web.archive.org/web/20200216211628/https://www.dougmeyer2020.com/",
+                "type": "string"
+              },
+              "datatype": "url"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1476",
+          "P407",
+          "P7588",
+          "P582",
+          "P2241",
+          "P1065"
+        ],
+        "id": "Q14827288$DFACFE54-0E4A-4366-A192-54309AB5576B",
+        "rank": "normal"
+      }
+    ],
+    "P8934": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8934",
+          "hash": "84ed76b4bc46b5608437de490ea8151b5c61643e",
+          "datavalue": {
+            "value": "https://lists.wikimedia.org/pipermail/wikitech-l/",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P968": [
+            {
+              "snaktype": "value",
+              "property": "P968",
+              "hash": "47d1123f1c8b86f5b04a6fc6cf762a42643e4383",
+              "datavalue": {
+                "value": "mailto:wikitech-l@lists.wikimedia.org",
+                "type": "string"
+              },
+              "datatype": "url"
+            }
+          ],
+          "P2360": [
+            {
+              "snaktype": "value",
+              "property": "P2360",
+              "hash": "32b43437f27a78b426a10d1d7aa62c6381fc791e",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 5482740,
+                  "id": "Q5482740"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P968",
+          "P2360"
+        ],
+        "id": "Q14827288$06dfbf7f-4220-c720-74d3-55884104dcd0",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6a6f2cae00afa55efb101169af639e1714a051ea",
+            "snaks": {
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "39a628fd7c49740a8a23e27a092d89f703c95049",
+                  "datavalue": {
+                    "value": "https://lists.wikimedia.org/mailman/listinfo/wikitech-l",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "984752106eee6e5baea4a09644311fea49c3f053",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2020-12-18T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P854",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P2671": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2671",
+          "hash": "65330e211659fbeee673e84e1cf5026f78270e06",
+          "datavalue": {
+            "value": "/g/12q4_b4qj",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q14827288$AFD2AEFF-4800-4698-B340-64E47A13D514",
+        "rank": "normal"
+      }
+    ],
+    "P1687": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1687",
+          "hash": "431baf4a0a7e5dfeda7d5328beadb56599ed0f87",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 143,
+              "id": "P143"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q14827288$9eed68f2-4458-83a9-23d3-879df70eb235",
+        "rank": "normal"
+      }
+    ],
+    "P1889": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "64b2093d0d54c0dc83f4395736dce437332d62c4",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 10823887,
+              "id": "Q10823887"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$e8b15739-4252-617c-5b93-7a70e6067c1c",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "739f5f7bc9d82d8cf2bbfe61af636af4bf37dbc8",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 138838654,
+              "id": "Q138838654"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$80a64187-4447-3d2c-e6df-8ff696440efd",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "5bdf226e95e8517ccb37a8032a80adc25740b13b",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 16695773,
+              "id": "Q16695773"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$ed0db47b-4cf4-b053-6c7c-4f4f7e41c301",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "5911fafee2a445a452b2f356e0c35f589aaa67d9",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 139978892,
+              "id": "Q139978892"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$4812cc82-470f-7105-2877-7d6053bdada8",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "086294305456c23b56cc8dba410a4fc91c635cec",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 4234303,
+              "id": "Q4234303"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$136cdb57-4099-ab7f-631f-9d5ca03baa45",
+        "rank": "normal"
+      }
+    ],
+    "P154": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P154",
+          "hash": "8e39056c216efd144fac85510af1f463575a4a85",
+          "datavalue": {
+            "value": "Wikimedia logo family complete-2023.svg",
+            "type": "string"
+          },
+          "datatype": "commonsMedia"
+        },
+        "type": "statement",
+        "id": "Q14827288$931e6b67-4421-3987-5f05-ba6ebebbf299",
+        "rank": "normal"
+      }
+    ],
+    "P3984": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3984",
+          "hash": "50ac16532aba45c7ed21a9527e9b1952b95fa6eb",
+          "datavalue": {
+            "value": "wikimedia",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P407": [
+            {
+              "snaktype": "value",
+              "property": "P407",
+              "hash": "daf1c4fcb58181b02dff9cc89deb084004ddae4b",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1860,
+                  "id": "Q1860"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P407"
+        ],
+        "id": "Q14827288$e3523863-45f9-cb1a-b24c-b0a0fad35320",
+        "rank": "normal"
+      }
+    ],
+    "P1552": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1552",
+          "hash": "9ecc2a27bc9961a9340618f0ccce4b3b794477f3",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1293664,
+              "id": "Q1293664"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q14827288$d18aab49-489e-e847-d181-a88471851fde",
+        "rank": "normal"
+      }
+    ]
+  }
+}

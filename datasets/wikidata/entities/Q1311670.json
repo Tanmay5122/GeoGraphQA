@@ -1,0 +1,296 @@
+{
+  "type": "item",
+  "id": "Q1311670",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "rail infrastructure"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "immovable parts of rail transport"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "railway infrastructure"
+      },
+      {
+        "language": "en",
+        "value": "rail transport infrastructure"
+      }
+    ]
+  },
+  "claims": {
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "513364bdd9db6525e8eb098cf58da49f6277a51a",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 6277946,
+              "id": "Q6277946"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$4114C635-9CA7-40D1-9E56-DCE3E357F39D",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "41412740c4e94b6c030e3f3971f673b22adbfcdb",
+          "datavalue": {
+            "value": "Rail transport infrastructure",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q1311670$9590aa8a-461a-2213-a3bb-0fe571e67289",
+        "rank": "normal"
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "f24d2ba2fb74c57dc60a35e4ea846b80b9422fdd",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 376799,
+              "id": "Q376799"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$eda70e53-462c-92b9-f37f-5e8ddd100452",
+        "rank": "normal"
+      }
+    ],
+    "P361": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P361",
+          "hash": "8fbdaf691624c0e9db0a409fb8a30d2c7a22d6a6",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 22667,
+              "id": "Q22667"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$b5900e30-46ee-1d81-0070-3e4f91b7178a",
+        "rank": "normal"
+      }
+    ],
+    "P460": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P460",
+          "hash": "8a5a4d34702ef9d88b81eba938b6a577f2016c3b",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 800279,
+              "id": "Q800279"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$e935ee8e-4952-6289-f5e8-34cb74e1cd34",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P460",
+          "hash": "ff26c58783b755eb714cc5d219bdb2f41eecd901",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 16608251,
+              "id": "Q16608251"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$c21dd0cb-4dee-5bc7-180c-dbaa1143cfa0",
+        "rank": "normal"
+      }
+    ],
+    "P527": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "a1d52de507c0997a2dd262252a051e377e0946ba",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 2678338,
+              "id": "Q2678338"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$2a0335d9-4ff3-5c04-6d85-3da9185629ea",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "bf1eb7d7b6131eacca02046c2b9da93a3294ca7c",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 55488,
+              "id": "Q55488"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$a867e641-4ad1-1901-65a6-e9d04dc0859c",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "d1dfb483c4943b3e4abdcdd0bcd3a032cb5a2154",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 862562,
+              "id": "Q862562"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$417b88e5-48b3-12e7-6c58-6303324a7640",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "33b0902e241a3c462b037abbfb921e51242d1676",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 800279,
+              "id": "Q800279"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1311670$d1b9d3fd-47e6-fb02-89a2-b4aa42e9a7d2",
+        "rank": "normal"
+      }
+    ],
+    "P2671": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2671",
+          "hash": "bb41bd8855ed8fed69a601ccdafb1420cc731195",
+          "datavalue": {
+            "value": "/g/1225q3zr",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1311670$53276C3A-21F0-4311-AB6C-3807A82D7F37",
+        "rank": "normal"
+      }
+    ],
+    "P4212": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P4212",
+          "hash": "ef3ac8f7d454583b16b5225f7d29258e188bb9a6",
+          "datavalue": {
+            "value": "crtp8HveLxYu9",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1311670$32AD6464-0851-4FE9-A22A-10CC7687060F",
+        "rank": "normal"
+      }
+    ],
+    "P4644": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P4644",
+          "hash": "6ce5cb866f59f69187b6a457fb04bbf133d9d978",
+          "datavalue": {
+            "value": "ceb0d9a0-96c6-4334-bcf4-c529e314d1ac",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1311670$29EB8063-F676-49F5-9000-BCB37C985A5B",
+        "rank": "normal"
+      }
+    ],
+    "P18": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P18",
+          "hash": "81d37327d10d185e96a9c4729e8393995dd352bd",
+          "datavalue": {
+            "value": "Dworzec PKP Olsztyn 0001.JPG",
+            "type": "string"
+          },
+          "datatype": "commonsMedia"
+        },
+        "type": "statement",
+        "id": "Q1311670$74378788-4180-121e-363e-9270226be597",
+        "rank": "normal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "source_title": "India_Test",
+  "nodes": [
+    {
+      "node_id": "country:india",
+      "name": "India",
+      "node_type": "COUNTRY",
+      "properties": {
+        "original_name": "India",
+        "wikidata_id": "Q668",
+        "description": "country in South Asia",
+        "aliases": [
+          "Al Hind",
+          "Bharat Ganarajya",
+          "Bharata",
+          "Bharatvarsh",
+          "Hindoostan",
+          "Hindustan",
+          "Indostan",
+          "Republic of India",
+          "Tenjiku",
+          "Tianzhu"
+        ],
+        "confidence": 0.923076923076923,
+        "resolved": true,
+        "source": "India_Test"
+      }
+    },
+    {
+      "node_id": "country:pakistan",
+      "name": "Pakistan",
+      "node_type": "COUNTRY",
+      "properties": {
+        "original_name": "Pakistan",
+        "wikidata_id": "Q843",
+        "description": "sovereign state in South Asia",
+        "aliases": [
+          "Hồi Quốc",
+          "Islamic Republic of Pakistan",
+          "Republic of Pakistan",
+          "Tây Hồi",
+          "pk"
+        ],
+        "confidence": 0.9142857142857143,
+        "resolved": true,
+        "source": "India_Test"
+      }
+    },
+    {
+      "node_id": "location:brics",
+      "name": "BRICS",
+      "node_type": "ORGANIZATION",
+      "properties": {
+        "original_name": "BRICS",
+        "wikidata_id": "Q243630",
+        "description": "association of Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, and the United Arab Emirates",
+        "aliases": [
+          "BRICS+",
+          "Brazil, Russia, India, China and South Africa",
+          "Brazil, Russia, India, China, South Africa",
+          "Brazil, Russia, India, China, and South Africa"
+        ],
+        "confidence": 0.8318181818181818,
+        "resolved": true,
+        "source": "India_Test"
+      }
+    },
+    {
+      "node_id": "location:new_delhi",
+      "name": "New Delhi",
+      "node_type": "CITY",
+      "properties": {
+        "original_name": "New Delhi",
+        "wikidata_id": "Q987",
+        "description": "capital city of India",
+        "aliases": [
+          "NDMC area",
+          "Nai Dilli",
+          "Nayi Dilli",
+          "New Delhi Municipal Council Area"
+        ],
+        "confidence": 0.7611111111111111,
+        "resolved": true,
+        "source": "India_Test"
+      }
+    },
+    {
+      "node_id": "person:hindi",
+      "name": "Hindi",
+      "node_type": "LANGUAGE",
+      "properties": {
+        "original_name": "Hindi",
+        "wikidata_id": "Q1568",
+        "description": "Indo-Aryan language spoken in India",
+        "aliases": [
+          "Hindi language",
+          "Modern Standard Hindi"
+        ],
+        "confidence": 0.7552631578947369,
+        "resolved": true,
+        "source": "India_Test"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "Q668",
+      "target_id": "Q843",
+      "relation_type": "BORDERS",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q668",
+      "target_id": "Q243630",
+      "relation_type": "BORDERS",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q668",
+      "target_id": "Q987",
+      "relation_type": "BORDERS",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q668",
+      "target_id": "Q1568",
+      "relation_type": "BORDERS",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q843",
+      "target_id": "Q243630",
+      "relation_type": "MEMBER_OF",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q843",
+      "target_id": "Q987",
+      "relation_type": "MEMBER_OF",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q843",
+      "target_id": "Q1568",
+      "relation_type": "MEMBER_OF",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q243630",
+      "target_id": "Q987",
+      "relation_type": "CAPITAL_OF",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q243630",
+      "target_id": "Q1568",
+      "relation_type": "CAPITAL_OF",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    },
+    {
+      "source_id": "Q987",
+      "target_id": "Q1568",
+      "relation_type": "CAPITAL_OF",
+      "properties": {
+        "confidence": 0.7,
+        "extractor": "rule_based_v1"
+      }
+    }
+  ]
+}

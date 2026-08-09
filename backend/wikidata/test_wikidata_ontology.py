@@ -1,4 +1,4 @@
-from backend.graph.wikidata_client import WikidataClient
+from backend.wikidata.wikidata_client import WikidataClient
 from backend.wikidata.wikidata_ontology import WikidataOntologyResolver
 
 

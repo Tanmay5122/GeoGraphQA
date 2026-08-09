@@ -1,0 +1,51 @@
+{
+  "type": "item",
+  "id": "Q115096159",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "sibling project"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "project that is related to another"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "brother project"
+      },
+      {
+        "language": "en",
+        "value": "sister project"
+      }
+    ]
+  },
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "21e1b9b8e94e5fea2e5cf85b6165c4092e41113f",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 170584,
+              "id": "Q170584"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q115096159$a9d74cd6-4e4d-9069-b687-999ea0c40923",
+        "rank": "normal"
+      }
+    ]
+  }
+}

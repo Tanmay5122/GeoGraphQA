@@ -1,0 +1,4193 @@
+{
+  "type": "item",
+  "id": "Q163740",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "nonprofit organization"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "organization operated for a collective benefit"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "not-for-profit organization"
+      },
+      {
+        "language": "en",
+        "value": "non-profit organization"
+      },
+      {
+        "language": "en",
+        "value": "non profit organization"
+      },
+      {
+        "language": "en",
+        "value": "non-profit organisation"
+      },
+      {
+        "language": "en",
+        "value": "nonprofit organisation"
+      },
+      {
+        "language": "en",
+        "value": "not-for-profit organisation"
+      },
+      {
+        "language": "en",
+        "value": "not for profit organization"
+      },
+      {
+        "language": "en",
+        "value": "civil association"
+      },
+      {
+        "language": "en",
+        "value": "citizen sector organization"
+      },
+      {
+        "language": "en",
+        "value": "civil society organization"
+      },
+      {
+        "language": "en",
+        "value": "non-profit agency"
+      },
+      {
+        "language": "en",
+        "value": "nonprofit institution"
+      },
+      {
+        "language": "en",
+        "value": "non-profit institution"
+      },
+      {
+        "language": "en",
+        "value": "not for profit institution"
+      },
+      {
+        "language": "en",
+        "value": "Organizations, Nonprofit"
+      },
+      {
+        "language": "en",
+        "value": "NPI"
+      },
+      {
+        "language": "en",
+        "value": "np organization"
+      },
+      {
+        "language": "en",
+        "value": "nonprofit"
+      },
+      {
+        "language": "en",
+        "value": "non-profit"
+      }
+    ]
+  },
+  "claims": {
+    "P461": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P461",
+          "hash": "f2ea4eadce08d7eaf596e4af36d5f70e7f414486",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 21980538,
+              "id": "Q21980538"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$22acf007-4ed5-a59d-8da8-72d5bd343cb8",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P461",
+          "hash": "56c1922e3a1622a4e1f916d1bb1b075d454e3791",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 5466627,
+              "id": "Q5466627"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1013": [
+            {
+              "snaktype": "value",
+              "property": "P1013",
+              "hash": "48750cca447128543d2f08abafa0de0276410ebd",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 708676,
+                  "id": "Q708676"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1013"
+        ],
+        "id": "Q163740$e4e04414-40f7-05c7-ad9e-220897f55621",
+        "rank": "normal"
+      }
+    ],
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "c5bf6a32c1100c3f4a0f62e9421dae9bbc2e2d4d",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 6178741,
+              "id": "Q6178741"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$9E4509F8-0036-4319-B22D-62854E099A9D",
+        "rank": "normal"
+      }
+    ],
+    "P646": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P646",
+          "hash": "af2fe6c6339aeb9354df0bc0955626d51c80f6b6",
+          "datavalue": {
+            "value": "/m/0259tnd",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$CA6CE36F-B3E6-473B-87DA-6C9FD3213658",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2b00cb481cddcac7623114367489b5c194901c4a",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "a94b740202b097dd33355e0e6c00e54b9395e5e0",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 15241312,
+                      "id": "Q15241312"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P577": [
+                {
+                  "snaktype": "value",
+                  "property": "P577",
+                  "hash": "fde79ecb015112d2f29229ccc1ec514ed3e71fa2",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2013-10-28T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P577"
+            ]
+          }
+        ]
+      }
+    ],
+    "P349": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P349",
+          "hash": "00b7cd5ec0ebc2efb5fa687444a0128e9c01aae8",
+          "datavalue": {
+            "value": "00577640",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$cc4033c5-4799-4907-be8e-aa2a550b759d",
+        "rank": "normal"
+      }
+    ],
+    "P244": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P244",
+          "hash": "848117e21fa46a12db75aac4a73219e56a92b0f3",
+          "datavalue": {
+            "value": "sh85032985",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$f38b1601-4e14-a1cb-d9bb-89f7044cdb44",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3a2057be84ee35f25d46bc0fc23e330791c7bbb6",
+            "snaks": {
+              "P13388": [
+                {
+                  "snaktype": "value",
+                  "property": "P13388",
+                  "hash": "4426c8bf7b45cd61d027914f18d9826dd0770abd",
+                  "datavalue": {
+                    "value": "isut194",
+                    "type": "string"
+                  },
+                  "datatype": "external-id"
+                }
+              ],
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "077f749048025e52d493195f4cf603981f01810a",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 131863070,
+                      "id": "Q131863070"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "7d777e2c2d457dccb2c6d13aa1dd0f4fc464fa7e",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2025-03-16T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P13388",
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P1709": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1709",
+          "hash": "7b889883f2198a85c9237022495e97ef9c14f2f3",
+          "datavalue": {
+            "value": "http://dbpedia.org/ontology/Non-ProfitOrganisation",
+            "type": "string"
+          },
+          "datatype": "url"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P973": [
+            {
+              "snaktype": "value",
+              "property": "P973",
+              "hash": "98bc945505f985d90b9ae4d8ada6f62ba4d5fac4",
+              "datavalue": {
+                "value": "http://mappings.dbpedia.org/index.php/OntologyClass:Non-ProfitOrganisation",
+                "type": "string"
+              },
+              "datatype": "url"
+            }
+          ],
+          "P813": [
+            {
+              "snaktype": "value",
+              "property": "P813",
+              "hash": "757fdbc5d1aa0fc1ca2f1cbc5d467a4e8b531468",
+              "datavalue": {
+                "value": {
+                  "time": "+2015-06-16T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P973",
+          "P813"
+        ],
+        "id": "Q163740$35A090FF-EEDA-4E82-9840-A4AB463788D1",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "8f08ac3e0839bdbc4c6eb8d671e772deb12ba423",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "250b03083f7971a02473af3e43115ef521b1440d",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 465,
+                      "id": "Q465"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143"
+            ]
+          }
+        ]
+      }
+    ],
+    "P1014": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1014",
+          "hash": "22ffb8f3bebe0182a6c5f55d1506369427259430",
+          "datavalue": {
+            "value": "300253162",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$385BE57B-FF3A-41E7-9D7F-09B4172448A5",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "431028a6f2289885f127f008e7905a83ab5ee50b",
+          "datavalue": {
+            "value": "Non-profit organizations",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q163740$56D28C7F-CC47-4BB9-B564-BDE0BF0CC504",
+        "rank": "normal"
+      }
+    ],
+    "P227": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P227",
+          "hash": "f4d177cf6df2c5c318228457a7951b67504ff9b9",
+          "datavalue": {
+            "value": "4293729-2",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "7f45a978c83390a0cef0f2f85ce1c56613022fbf",
+              "datavalue": {
+                "value": "Nonprofit-Organisation",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P4970": [
+            {
+              "snaktype": "value",
+              "property": "P4970",
+              "hash": "7e8ca0c5557549d4f61a73bc18d5b195c024178e",
+              "datavalue": {
+                "value": "Organisation ohne Erwerbscharakter",
+                "type": "string"
+              },
+              "datatype": "string"
+            },
+            {
+              "snaktype": "value",
+              "property": "P4970",
+              "hash": "d5c98e3bf0c4b0373184bd1c95c0abfd34efa683",
+              "datavalue": {
+                "value": "Non-profit-Organisation",
+                "type": "string"
+              },
+              "datatype": "string"
+            },
+            {
+              "snaktype": "value",
+              "property": "P4970",
+              "hash": "331742a481120ca33e82d54e3e964f311a6cdefa",
+              "datavalue": {
+                "value": "NPO",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P4970"
+        ],
+        "id": "Q163740$4661B5B3-29E8-4279-8EAD-8CCF3D61743E",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "d1372192a0094f59ca8eaa02738e0d7d74a3eec4",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "85f38548b219245e3f613c704218efd0595de8da",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 13219454,
+                      "id": "Q13219454"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P244": [
+                {
+                  "snaktype": "value",
+                  "property": "P244",
+                  "hash": "848117e21fa46a12db75aac4a73219e56a92b0f3",
+                  "datavalue": {
+                    "value": "sh85032985",
+                    "type": "string"
+                  },
+                  "datatype": "external-id"
+                }
+              ],
+              "P407": [
+                {
+                  "snaktype": "value",
+                  "property": "P407",
+                  "hash": "daf1c4fcb58181b02dff9cc89deb084004ddae4b",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 1860,
+                      "id": "Q1860"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "ebea7d11c9cefe6893c4a930a7387aac847ad521",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2023-10-30T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P244",
+              "P407",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P3417": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3417",
+          "hash": "419993b5409a2e1a7caf5ca288e0980ae5e0d356",
+          "datavalue": {
+            "value": "Nonprofit-Organizations-1",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$D94B8BA6-E550-47B6-85D0-B29F4830C14A",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3b0a5bb3c1f955edce73740124f7d935698092ad",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "3ac9682e789a3a3791d4fd088b265ea03abef101",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 51711,
+                      "id": "Q51711"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P508": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P508",
+          "hash": "67cc06653e166ddcce18a5cfa73a92f318f78d9b",
+          "datavalue": {
+            "value": "2132",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$413AE6ED-3FB2-4D5E-8183-4E00E77E5B9E",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ff65511d37e885bcf005b99c2241192548c3f03a",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "3b090a7bae73c288393b2c8b9846cc7ed9a58f91",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 16583225,
+                      "id": "Q16583225"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P3827": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3827",
+          "hash": "08d033af56a5868d556392a1b36bf225e3855593",
+          "datavalue": {
+            "value": "nonprofit-organizations",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$12EFA173-76B7-4555-B947-626637E4A682",
+        "rank": "normal"
+      }
+    ],
+    "P1424": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1424",
+          "hash": "cdfee12c4912deb941fb07102df8fc7612da5ae1",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 5622928,
+              "id": "Q5622928"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$5a3affc5-473b-32e7-a0f2-f1ff4146bc70",
+        "rank": "normal"
+      }
+    ],
+    "P3916": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3916",
+          "hash": "2eceac5017dae79069d882145ecda8af59ce6265",
+          "datavalue": {
+            "value": "concept3210",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$495BDCB6-0CF3-461A-A253-BC08C3A915EC",
+        "rank": "normal"
+      }
+    ],
+    "P3222": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3222",
+          "hash": "7bddbe868d537680e5c343463df882bbe5c48150",
+          "datavalue": {
+            "value": "ideell-förening",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$2B37878A-01F1-4C0F-8F9D-C8827B2AF196",
+        "rank": "normal"
+      }
+    ],
+    "P1051": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1051",
+          "hash": "00601e8672a9b0621077a99050079d19eb7cb1c4",
+          "datavalue": {
+            "value": "1252",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$5CFB92C5-C33F-418B-B0C0-AF949EF05A5D",
+        "rank": "normal"
+      }
+    ],
+    "P1417": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1417",
+          "hash": "aee79e36759c85a4b8107bddb133d1021602b506",
+          "datavalue": {
+            "value": "topic/nonprofit-organization",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "ae3def087e799372e90b6b5c2201ef94cabdff0e",
+              "datavalue": {
+                "value": "nonprofit organization",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P2093": [
+            {
+              "snaktype": "value",
+              "property": "P2093",
+              "hash": "7752667873f9a12ab7c63019777b922d5fb0d50c",
+              "datavalue": {
+                "value": "Renee Irvin",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P2093"
+        ],
+        "id": "Q163740$5C516EEF-2597-4F07-B20C-D8FE54B89080",
+        "rank": "normal"
+      }
+    ],
+    "P1225": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1225",
+          "hash": "771003376e963b5238a4645c6eef2db83c273618",
+          "datavalue": {
+            "value": "10644512",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$23AE57E6-AB7B-4943-980F-6C46DBEF7CCA",
+        "rank": "normal"
+      }
+    ],
+    "P2581": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2581",
+          "hash": "7a7599f1eb09c3406cfbbf6de0a087145d2613e9",
+          "datavalue": {
+            "value": "00057958n",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$A8A2CC8B-723E-4870-879C-4D3C93BD7219",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "248ac337a217a5f5eed7139a82a4e60931611af0",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "25b816aab41db18565946259c950aed6de05dd1e",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 4837690,
+                      "id": "Q4837690"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P1813": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "0c3c5e517bd04b28b5171784dafbf3f489085640",
+          "datavalue": {
+            "value": {
+              "text": "NPO",
+              "language": "en"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "9116ae48c6e394ae0ef0282b2aaf22902c47f971",
+              "datavalue": {
+                "value": {
+                  "text": "non-profit organization",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$7d1c16e4-4867-911b-007f-fcd0a14ec92c",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "0087b76889a08366da3f99c4066c9f53f8b3e754",
+          "datavalue": {
+            "value": {
+              "text": "OSAL",
+              "language": "es"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "2fc70b25f21f73503b58abfedcf704d8c1e7396c",
+              "datavalue": {
+                "value": {
+                  "text": "organización sin ánimo de lucro",
+                  "language": "es"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$691e8d46-40ef-8df4-45ab-51e858e81928",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "5aa48a5c95f40fe67388ec8a59e9cad197836ca5",
+          "datavalue": {
+            "value": {
+              "text": "OSFL",
+              "language": "es"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "9b273e5222a66b5b0446660d047ebbf1558ef7ae",
+              "datavalue": {
+                "value": {
+                  "text": "organización sin fines de lucro",
+                  "language": "es"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$822aeead-4a97-5961-50b2-943d463d1a4a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "9ba76f89705d23f31ba3485c8c3552c27b099d7c",
+          "datavalue": {
+            "value": {
+              "text": "ONL",
+              "language": "es"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "1e7cc7a64f88b04e1d836581102542a5a7999b04",
+              "datavalue": {
+                "value": {
+                  "text": "organización no lucrativa",
+                  "language": "es"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$dbfc0328-4cc3-fa7f-7b5a-f6c028f90437",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "639698ba4d06d09c80c62c36052c060928d67264",
+          "datavalue": {
+            "value": {
+              "text": "ESAL",
+              "language": "es"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "096e812516ab122a7ba6b223abb89d2995c22877",
+              "datavalue": {
+                "value": {
+                  "text": "entidad sin ánimo de lucro",
+                  "language": "es"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$26261d02-438c-3aae-a561-433f26910431",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "d3dc01f12887c95cbb660a2e9a0e94f6bbe4a381",
+          "datavalue": {
+            "value": {
+              "text": "idéburen organisation",
+              "language": "sv"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q163740$f307065b-4bcb-c081-c02a-2ee546aa9ed7",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "cd03530f60cba14305abdd9a82d0e8ef7a8a6cda",
+          "datavalue": {
+            "value": {
+              "text": "OSBL",
+              "language": "fr"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q163740$9a9a0a24-47de-ed18-50d6-08d594f31da9",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "930f5d0308972f9393308829fc7e017c4213ac97",
+          "datavalue": {
+            "value": {
+              "text": "מלכ\"ר",
+              "language": "he"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "3ead5ceecff14ff2444e4bc8a1183aafa6993b28",
+              "datavalue": {
+                "value": {
+                  "text": "מוסד ללא כוונת רווח",
+                  "language": "he"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$40a2a1d3-4a3b-2399-fce5-ca1b0236e976",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "7ba5e1105f87257c3ed7506f7ff15671226d3d1e",
+          "datavalue": {
+            "value": {
+              "text": "אלכ\"ר",
+              "language": "he"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "b8caca3d08dfafc367d354a70eac5f6962f8b51c",
+              "datavalue": {
+                "value": {
+                  "text": "ארגון ללא כוונת רווח",
+                  "language": "he"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$301ccea5-45f4-3f24-0566-47afe2fe7c19",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "431cb822a0be63c37772bcb6ab3eeed906dc1c99",
+          "datavalue": {
+            "value": {
+              "text": "NPO",
+              "language": "de"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2561": [
+            {
+              "snaktype": "value",
+              "property": "P2561",
+              "hash": "f656aaeaf0c4a503a663c4e82f550c725f99ce85",
+              "datavalue": {
+                "value": {
+                  "text": "Non-Profit-Organisation",
+                  "language": "de"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2561"
+        ],
+        "id": "Q163740$cb6ee6df-420d-cdfd-ab96-8012ac4260e7",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "eb024c2ab19427906c086c28814bfbd3ad10217e",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "019a50b7de741e0068bde41c9d9955b22a5de47b",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 36578,
+                      "id": "Q36578"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P227": [
+                {
+                  "snaktype": "value",
+                  "property": "P227",
+                  "hash": "f4d177cf6df2c5c318228457a7951b67504ff9b9",
+                  "datavalue": {
+                    "value": "4293729-2",
+                    "type": "string"
+                  },
+                  "datatype": "external-id"
+                }
+              ],
+              "P407": [
+                {
+                  "snaktype": "value",
+                  "property": "P407",
+                  "hash": "46bfd327b830f66f7061ea92d1be430c135fa91f",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 188,
+                      "id": "Q188"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "ebea7d11c9cefe6893c4a930a7387aac847ad521",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2023-10-30T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P227",
+              "P407",
+              "P813"
+            ]
+          }
+        ]
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "58747a3a904a0cb2d4677648a2bd58c8127c2799",
+          "datavalue": {
+            "value": {
+              "text": "НКО",
+              "language": "ru"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q163740$f47b71d6-41ef-3ae5-b104-b1d6645fc832",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "6248a4c0596ef1896614d0987ca09e82feb2200b",
+          "datavalue": {
+            "value": {
+              "text": "NPO",
+              "language": "lt"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q163740$3944ab32-460f-c8e0-57d0-61ad46e7868a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "44a19287330b6b80f85db43bafc148b2bda31dc1",
+          "datavalue": {
+            "value": {
+              "text": "OSAL",
+              "language": "gl"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q163740$b56bcd2b-4271-3cb0-03db-8b774ddcd01c",
+        "rank": "normal"
+      }
+    ],
+    "P3911": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3911",
+          "hash": "8ba4504852ef6341e9a0d1c72e71d9adb8c9d9ab",
+          "datavalue": {
+            "value": "12047-0",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P4390": [
+            {
+              "snaktype": "value",
+              "property": "P4390",
+              "hash": "1a4df62914ea9afca349bd5fb5d8efd5832d83fa",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 39893449,
+                  "id": "Q39893449"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P4390"
+        ],
+        "id": "Q163740$6EB75ADE-B7BA-42C4-9354-D2FA1880996A",
+        "rank": "normal"
+      }
+    ],
+    "P5250": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5250",
+          "hash": "94c5da4dd642a1595ce29b17dbc42ec1ef8b6874",
+          "datavalue": {
+            "value": "108",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$B16B1AB8-85B0-4070-9371-9F96D7B735F9",
+        "rank": "normal"
+      }
+    ],
+    "P2579": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2579",
+          "hash": "7659b7df1b81fd0e9d5eb56310a26f33d9972487",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 975065,
+              "id": "Q975065"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$B7293E95-1711-4004-A574-94459E4774C1",
+        "rank": "normal"
+      }
+    ],
+    "P486": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P486",
+          "hash": "994467628f8af98e20e0ef42495f405ccdcbe95b",
+          "datavalue": {
+            "value": "D009939",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "cb17992fc3b8339043b9f972a74e90640b803ba8",
+              "datavalue": {
+                "value": "Organizations, Nonprofit",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$56718BD8-7C32-44A2-8326-A0A7CE252217",
+        "rank": "normal"
+      }
+    ],
+    "P7033": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7033",
+          "hash": "35f27586ecc7c4171bae255ec082594573c39f64",
+          "datavalue": {
+            "value": "scot/3471",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$B7CF8ADD-70E4-4A8A-8278-5C86CAC5B0CE",
+        "rank": "normal"
+      }
+    ],
+    "P5437": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5437",
+          "hash": "2f601dd3c5611576ed6f0a4c33dafa935c98b5f2",
+          "datavalue": {
+            "value": "4204",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P4390": [
+            {
+              "snaktype": "value",
+              "property": "P4390",
+              "hash": "1a4df62914ea9afca349bd5fb5d8efd5832d83fa",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 39893449,
+                  "id": "Q39893449"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ],
+          "P459": [
+            {
+              "snaktype": "value",
+              "property": "P459",
+              "hash": "3084e3b8a8327068d29db87271ae41c0e0c567fc",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1266546,
+                  "id": "Q1266546"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P4390",
+          "P459"
+        ],
+        "id": "Q163740$AD2267D7-D8FE-43FA-9AB6-01E2BD94D6F3",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "29d9261d3b24be2fb72a4e345a3e45cdf28eeed5",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "4b222ea31b6fcd95c95734ce289e8c0b903041e9",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 1370467,
+                      "id": "Q1370467"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "906490cb26d50131e0290371d0ce82d503c6c5e9",
+                  "datavalue": {
+                    "value": "https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/eurovoc",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P854"
+            ]
+          }
+        ]
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "70336113826d7017d5e5fc2be15e4362ea9445b7",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 43229,
+              "id": "Q43229"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$ad3e84c6-44bf-6063-1bb0-102cf5026653",
+        "rank": "normal"
+      }
+    ],
+    "P2347": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2347",
+          "hash": "f06ea28c955b957476ede2928bda2b63b37d880c",
+          "datavalue": {
+            "value": "4610",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P14457": [
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "ee97b849798734efc7e70e9aef9dbe5d9fc21006",
+              "datavalue": {
+                "value": {
+                  "text": "allmännyttiga samfund",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "55cec7027e1d07ed3494972bfb2af2affc94bfff",
+              "datavalue": {
+                "value": {
+                  "text": "yleishyödylliset yhteisöt",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "f5beabc0b8a7285bb5decb6cddd6804d1ea0892f",
+              "datavalue": {
+                "value": {
+                  "text": "non-profit corporations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P14458": [
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "a66343067d4edad0e71247704f66a811d9766b79",
+              "datavalue": {
+                "value": {
+                  "text": "non-profit organisations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "a12f0c6da1b781b36757e0cf6b82c8c3f1d3f69d",
+              "datavalue": {
+                "value": {
+                  "text": "voittoa tavoittelemattomat organisaatiot",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "102113255055adacf0bbf8778655e79c7ea214a6",
+              "datavalue": {
+                "value": {
+                  "text": "icke-vinstsyftande organisationer",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "30ef34e7cd2f63984f7165610e70be198f00928c",
+              "datavalue": {
+                "value": {
+                  "text": "non-profit-organisaatiot",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "76d510359013d4b50f9d0905529daa4241ea7f9a",
+              "datavalue": {
+                "value": {
+                  "text": "non-profit organizations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "0c0126bb68d73f99f412df7f38ca0cc57a583179",
+              "datavalue": {
+                "value": {
+                  "text": "allmännyttiga organisationer",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "dfcf34dd6df2de5397203c50669b5d2827d50300",
+              "datavalue": {
+                "value": {
+                  "text": "corporations for the public good",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "ec814678fe02d4f3124a9eebcd6c3d226f6c8db0",
+              "datavalue": {
+                "value": {
+                  "text": "non profit-organisationer",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P14457",
+          "P14458"
+        ],
+        "id": "Q163740$7E147237-7EDB-4E15-91A5-E321317E2C16",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "f9bf1a1f034ddd51bd9928ac535e0f57d748e2cf",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "7133f11674741f52cadaae6029068fad9cbb52e3",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 89345680,
+                      "id": "Q89345680"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2347",
+          "hash": "fb7972d68879413ba8f7fab0560c917577651410",
+          "datavalue": {
+            "value": "17650",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P14457": [
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "5056ac2ce3ad20df83128fd9a7f545a569c3b8b2",
+              "datavalue": {
+                "value": {
+                  "text": "aatteelliset järjestöt",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "439432752d8b97025811cd7400f58e7455991769",
+              "datavalue": {
+                "value": {
+                  "text": "ideella organisationer",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "1d264558d580a523720ba1f3ae82208b0b11529a",
+              "datavalue": {
+                "value": {
+                  "text": "ideological organisations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P14458": [
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "04dbfa80729792ca12274f6f2f07ddce21f292f6",
+              "datavalue": {
+                "value": {
+                  "text": "aatteelliset yhdistykset",
+                  "language": "fi"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "5baf08419da172cc58c9d39f498d16da635e30d2",
+              "datavalue": {
+                "value": {
+                  "text": "ideologiska organisationer",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "2d5ca09f567e07352aedd6ae1fe68adab194615b",
+              "datavalue": {
+                "value": {
+                  "text": "ideella föreningar",
+                  "language": "sv"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14458",
+              "hash": "4488798f7332c18454feac191745fd205d335fa8",
+              "datavalue": {
+                "value": {
+                  "text": "ideological organizations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P14457",
+          "P14458"
+        ],
+        "id": "Q163740$1E06DA5F-AC42-4DEC-837F-8ACD64FD3201",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fb9dcdf3cc5b7f6309e949b4f4f99d273107c589",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "7133f11674741f52cadaae6029068fad9cbb52e3",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 89345680,
+                      "id": "Q89345680"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "16e79d50f8e533f40a18669ce637a2bc453f7e58",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2022-01-27T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P8408": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8408",
+          "hash": "caba5e3f3725e207cb3565079eba2a558e8c3b96",
+          "datavalue": {
+            "value": "NonProfitOrganization",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$B9670C7F-AD37-487E-9655-F0454D676576",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "9a681f9dd95c90224547c404e11295f4f7dcf54e",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "9d5780dddffa8746637a9929a936ab6b0f601e24",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 64139102,
+                      "id": "Q64139102"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "622a5a27fa5b25e7e7984974e9db494cf8460990",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2020-07-09T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P2924": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2924",
+          "hash": "0dfb6d8dd370657b801c7c851c9a0b39ae72926c",
+          "datavalue": {
+            "value": "2257319",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "9729feaeadd7e2d5d7aa354bbd9ea5d580c019d4",
+              "datavalue": {
+                "value": "НЕКОММЕРЧЕСКИЕ ОРГАНИЗАЦИИ",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$5b5f7e36-484e-a8b7-cd64-4806484a1eb6",
+        "rank": "normal"
+      }
+    ],
+    "P1343": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1343",
+          "hash": "351e9e75911c3cdfde46f49fecb9279d51acc1fb",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 103892210,
+              "id": "Q103892210"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P2699": [
+            {
+              "snaktype": "value",
+              "property": "P2699",
+              "hash": "b47fc2cc8e9c25b553f337b9eff0d4a1b2738beb",
+              "datavalue": {
+                "value": "https://new.opengreenmap.org/browse/sites?icon=5ca7bfd5ecd8490100cab9bb",
+                "type": "string"
+              },
+              "datatype": "url"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P2699"
+        ],
+        "id": "Q163740$22AB565D-AC0A-4A67-8D8C-BCFBDDABF917",
+        "rank": "normal"
+      }
+    ],
+    "P3847": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3847",
+          "hash": "e7144c9fca383d023b00aa0c8dd50050cfe0d564",
+          "datavalue": {
+            "value": "nonprofit_organizations",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$57f62436-4a1d-4dfd-7f42-e5bdc5f668b0",
+        "rank": "normal"
+      }
+    ],
+    "P8672": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8672",
+          "hash": "c241f4bda4d19918d75a5102b8fd7b83c7265006",
+          "datavalue": {
+            "value": "839543621107884032",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "97e0d03c41aa500e5ee0a767a541c00fbffdfaed",
+              "datavalue": {
+                "value": "Nonprofits",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$46968C0A-7D2E-4543-8ACC-7636F7D6D5CE",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "751960851fa235edaddbc9b689395740c56c71e1",
+            "snaks": {
+              "P1065": [
+                {
+                  "snaktype": "value",
+                  "property": "P1065",
+                  "hash": "cd432ccb4c173858e960ad05696c85162d5669ba",
+                  "datavalue": {
+                    "value": "https://web.archive.org/web/20210221120801/https://twitter.com/i/api/1.1/onboarding/task.json?flow_name=topics_selector",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ],
+              "P2960": [
+                {
+                  "snaktype": "value",
+                  "property": "P2960",
+                  "hash": "2f6cd8fdfa49e076c77e12f032eca37d5dbd8aea",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2021-02-21T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P1065",
+              "P2960"
+            ]
+          }
+        ]
+      }
+    ],
+    "P2390": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2390",
+          "hash": "219f7d81fc77af1fef5a7e3de4dab3f99c2d3c4d",
+          "datavalue": {
+            "value": "Nonprofit_organization",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "dac81118429be2e1052e4f65d20c1b7acc65f5e3",
+              "datavalue": {
+                "value": "Nonprofit organization",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P9675": [
+            {
+              "snaktype": "value",
+              "property": "P9675",
+              "hash": "126a801bfb9f93e815b8f2c4774758f490c74ecf",
+              "datavalue": {
+                "value": "238842",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P9675"
+        ],
+        "id": "Q163740$84eb4e40-46c3-5633-e1da-dc7b45de87d1",
+        "rank": "normal"
+      }
+    ],
+    "P452": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P452",
+          "hash": "9f00d8c5e63271d8b60931d578a0951336a23602",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1063076,
+              "id": "Q1063076"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$30372f91-4691-4c6f-7f7a-d20e9c92a6b4",
+        "rank": "normal"
+      }
+    ],
+    "P268": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P268",
+          "hash": "f681f8e7e7987602f21477cdb3977abf8852c0ed",
+          "datavalue": {
+            "value": "119498393",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "02cb533b9d879410172d380f720359a2961aebd0",
+              "datavalue": {
+                "value": "Associations sans but lucratif",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$fe4203fe-9f3c-4a8f-8ebf-d9ae7f93950c",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "9f7d08b8c08af16409456579de64b268a67920df",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "3b090a7bae73c288393b2c8b9846cc7ed9a58f91",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 16583225,
+                      "id": "Q16583225"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "547be060106bf3b07dce722a93c75c6cf0b03fd7",
+                  "datavalue": {
+                    "value": "https://thes.bncf.firenze.sbn.it/termine.php?id=2132",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "fa626481f5288f46170160e657d94c0b692e3140",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2021-06-13T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P854",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P9100": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P9100",
+          "hash": "c9d0e85b567d55e3f65bcb0d39ec3c9a4d27a675",
+          "datavalue": {
+            "value": "nonprofits",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$BCCBFF02-B3EA-431E-A4AE-FB9CFAA21172",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "e440e4df4891bf66a9e1601cc45daefcde18daf6",
+            "snaks": {
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "7ac069b22dbd9f2855ea7310657a3c16da33ffcf",
+                  "datavalue": {
+                    "value": "https://github.com/topics/nonprofits",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ],
+              "P1476": [
+                {
+                  "snaktype": "value",
+                  "property": "P1476",
+                  "hash": "593a45a84f39a6b879bf53ba87ed0ce509b8c0bb",
+                  "datavalue": {
+                    "value": {
+                      "text": "nonprofits · GitHub Topics · GitHub",
+                      "language": "en"
+                    },
+                    "type": "monolingualtext"
+                  },
+                  "datatype": "monolingualtext"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "8655c9658ea5d304f89dfa913c515caef816cd57",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2021-07-21T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P854",
+              "P1476",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P5869": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5869",
+          "hash": "39eaed0faf68d167bc03f0818c3a80706c67cc6d",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 20533,
+              "id": "Q20533"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P11527": [
+            {
+              "snaktype": "value",
+              "property": "P11527",
+              "hash": "03333cd9754e182cbd8cf05cf461c34d428ffcbe",
+              "datavalue": {
+                "value": {
+                  "entity-type": "property",
+                  "numeric-id": 31,
+                  "id": "P31"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-property"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P11527"
+        ],
+        "id": "Q163740$402266a6-4751-7b3b-b3a6-05c5093ab87d",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5869",
+          "hash": "f9f8a335ac59250b120ba76397a26712304348c0",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 170418,
+              "id": "Q170418"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P11527": [
+            {
+              "snaktype": "value",
+              "property": "P11527",
+              "hash": "03333cd9754e182cbd8cf05cf461c34d428ffcbe",
+              "datavalue": {
+                "value": {
+                  "entity-type": "property",
+                  "numeric-id": 31,
+                  "id": "P31"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-property"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P11527"
+        ],
+        "id": "Q163740$fb58d523-41fa-b127-a512-7960ec2ea83a",
+        "rank": "normal"
+      }
+    ],
+    "P3365": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P3365",
+          "hash": "a0cce82d79f18e4bb7417831ede2cd47944649a2",
+          "datavalue": {
+            "value": "non-profit",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "d86e9407b3eeb093e573435808027081251dc7ef",
+              "datavalue": {
+                "value": "non profit",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$248a9ab0-b726-449c-a2ab-d91ead6413a9",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "704672ce7cab2af83cdb70fc16e8f8a08693750f",
+            "snaks": {
+              "P143": [
+                {
+                  "snaktype": "value",
+                  "property": "P143",
+                  "hash": "5a343e7e758a4282a01316d3e959b6e653b767fc",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 11920,
+                      "id": "Q11920"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P4656": [
+                {
+                  "snaktype": "value",
+                  "property": "P4656",
+                  "hash": "03ec08a1f68d327fa30058a6d94ed6f051d5de4b",
+                  "datavalue": {
+                    "value": "https://it.wikipedia.org/w/index.php?title=Organizzazione_non_a_scopo_di_lucro&oldid=121221090",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P143",
+              "P4656"
+            ]
+          }
+        ]
+      }
+    ],
+    "P2004": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2004",
+          "hash": "af6617bd60ae1ad35325c497bc35d6f2dfa4fe32",
+          "datavalue": {
+            "value": "20586",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$9B356DBE-EC15-4D85-BC51-08212FBD17C8",
+        "rank": "normal"
+      }
+    ],
+    "P8189": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8189",
+          "hash": "b3a2b66fc1d59ccd41e4315948e40759bea4bff2",
+          "datavalue": {
+            "value": "987007565368705171",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P14457": [
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "4d435d3ce6d646a096524a788a4ccd0c1443972a",
+              "datavalue": {
+                "value": {
+                  "text": "Nonprofit organizations",
+                  "language": "en"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "d855fa23a6305a6659b847c87c72a256ea7288e4",
+              "datavalue": {
+                "value": {
+                  "text": "מוסדות ללא כוונת רווח",
+                  "language": "he"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            },
+            {
+              "snaktype": "value",
+              "property": "P14457",
+              "hash": "9a8763137e45efbb0c8dd48f470bc4c07fbbb6d0",
+              "datavalue": {
+                "value": {
+                  "text": "منظمات غير ربحية",
+                  "language": "ar"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P14457"
+        ],
+        "id": "Q163740$E5CFDEE7-9627-4F0E-9C99-4495F5B259E4",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "c8a47202c92936005b390eb36ddd267921b51f43",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "0ea73b3596b49258a7b7ec6495950779b99e875d",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 188915,
+                      "id": "Q188915"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P10283": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10283",
+          "hash": "3edb226cc18272ab4293afa1bd0bf600674ca544",
+          "datavalue": {
+            "value": "C2991981842",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$C52650FE-B409-4D17-9EAC-6B4C909348CA",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "c13ba4d7902ead2693f79396bc25bd35d4d14030",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "4a4f26a5361b5707266e48e425bf2be2f99fd2ab",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 107507571,
+                      "id": "Q107507571"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "435834d08182bb9f3dbe974ba9840af0f12899cc",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2022-01-26T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ],
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "a4a4bf53f22268815c51ec10fed608da703c9c7f",
+                  "datavalue": {
+                    "value": "https://docs.openalex.org/download-snapshot/snapshot-data-format",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813",
+              "P854"
+            ]
+          }
+        ]
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10283",
+          "hash": "a0fb18cb1c585147ce217562bf349ff149e071e4",
+          "datavalue": {
+            "value": "C2992586968",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$47831B54-841B-48C2-93FB-901219B8F460",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "c13ba4d7902ead2693f79396bc25bd35d4d14030",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "4a4f26a5361b5707266e48e425bf2be2f99fd2ab",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 107507571,
+                      "id": "Q107507571"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "435834d08182bb9f3dbe974ba9840af0f12899cc",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2022-01-26T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ],
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "a4a4bf53f22268815c51ec10fed608da703c9c7f",
+                  "datavalue": {
+                    "value": "https://docs.openalex.org/download-snapshot/snapshot-data-format",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813",
+              "P854"
+            ]
+          }
+        ]
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10283",
+          "hash": "cf07a947d99efeef3310dd593d9460efecd02ee0",
+          "datavalue": {
+            "value": "C2986758647",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$942A2631-7DCD-4403-8DCF-6D1B3C9EF13C",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "c13ba4d7902ead2693f79396bc25bd35d4d14030",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "4a4f26a5361b5707266e48e425bf2be2f99fd2ab",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 107507571,
+                      "id": "Q107507571"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "435834d08182bb9f3dbe974ba9840af0f12899cc",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2022-01-26T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ],
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "a4a4bf53f22268815c51ec10fed608da703c9c7f",
+                  "datavalue": {
+                    "value": "https://docs.openalex.org/download-snapshot/snapshot-data-format",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813",
+              "P854"
+            ]
+          }
+        ]
+      }
+    ],
+    "P691": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P691",
+          "hash": "7eb5fc7c54e49aa87bb2446c13d93f9725929cbd",
+          "datavalue": {
+            "value": "ph115448",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "2fbaa138d872935d2d9343644a0457b7df1d7d9b",
+              "datavalue": {
+                "value": "neziskové organizace",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$29D71BF3-DB22-4541-8F7B-1B9524BD444D",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P691",
+          "hash": "b623e57f2d2f5867e2d3b1ea3d7ca69be0ca8d15",
+          "datavalue": {
+            "value": "ph123286",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "1a81d3c2ddec00583e8767b4e3a8abde2ee2959f",
+              "datavalue": {
+                "value": "neziskový sektor",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$745A0D13-D53D-49CE-BE5D-3A6807CE67E7",
+        "rank": "normal"
+      }
+    ],
+    "P8168": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8168",
+          "hash": "98e2314bc2834d563fe122eea1cb2ffbfc61ba14",
+          "datavalue": {
+            "value": "Q434670",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$5E09A207-8AB4-4357-B71D-298BAE7C0E6B",
+        "rank": "normal"
+      }
+    ],
+    "P7502": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7502",
+          "hash": "5d0adf4b0a2d32df50a2f00aec5a88e5ad69f49f",
+          "datavalue": {
+            "value": "Nonprofit_organization-J6GYV",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$8AD8B253-544C-432F-BDC5-02D2BD02A16D",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ac8784d5ed2067ac678bfa10de21b5fc888f046e",
+            "snaks": {
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "849bf31a75ee81eef52deceed6ee34b2f429e12c",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2022-09-10T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ],
+              "P854": [
+                {
+                  "snaktype": "value",
+                  "property": "P854",
+                  "hash": "880a9e2e7b2e6f4a2fdafb007bee49a25855b396",
+                  "datavalue": {
+                    "value": "https://golden.com/wiki/Nonprofit_organization-J6GYV",
+                    "type": "string"
+                  },
+                  "datatype": "url"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P813",
+              "P854"
+            ]
+          }
+        ]
+      }
+    ],
+    "P7084": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P7084",
+          "hash": "a9b1e831ce3eaa8106941cc62efe08861bb15041",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 7192704,
+              "id": "Q7192704"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$DF8EE578-AD81-4209-9895-CCBCA9736289",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6648aaf83acc310450d94406bbfe2e0f713b7c67",
+            "snaks": {
+              "P3452": [
+                {
+                  "snaktype": "value",
+                  "property": "P3452",
+                  "hash": "6d373672f01286c373a7cc9d4d412073023b7a34",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 7192704,
+                      "id": "Q7192704"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P3452"
+            ]
+          }
+        ]
+      }
+    ],
+    "P5008": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5008",
+          "hash": "136e3fbe19158e73e4bfebf3f2d98a9df8638b7e",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 6173448,
+              "id": "Q6173448"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P585": [
+            {
+              "snaktype": "value",
+              "property": "P585",
+              "hash": "7661f66dd5b82a1ea92515ddb16c09ce3088edea",
+              "datavalue": {
+                "value": {
+                  "time": "+2022-10-31T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P585"
+        ],
+        "id": "Q163740$38C307FB-CF04-494C-BA36-2668877152F7",
+        "rank": "normal"
+      }
+    ],
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "302b930acf35e8bb9f32ce922de9faad431c03c2",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 10541491,
+              "id": "Q10541491"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$e306e4d4-4bb9-6986-c5be-9660ff96d151",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "e4995aa999dc831ce32dd06deb5ccb73431f6b09",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 17197366,
+              "id": "Q17197366"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$a9062a23-46ba-32b2-77e2-4326f9fb1656",
+        "rank": "normal"
+      }
+    ],
+    "P10565": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10565",
+          "hash": "3196e45b80578eb1ccbdf2dba28f9237f7d117c6",
+          "datavalue": {
+            "value": "147880",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "fcd693e857e509d756833ced3b1a367d16fda7cf",
+              "datavalue": {
+                "value": "非营利组织",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P921": [
+            {
+              "snaktype": "value",
+              "property": "P921",
+              "hash": "ce47f7a2116cd463eaf426df0701440c74e64e1e",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1118654,
+                  "id": "Q1118654"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P921"
+        ],
+        "id": "Q163740$308678EE-28EA-440A-BCF8-902198FF12A6",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10565",
+          "hash": "a80f5fade63f2729703911c05a091cf6bde998d3",
+          "datavalue": {
+            "value": "395482",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "fcd693e857e509d756833ced3b1a367d16fda7cf",
+              "datavalue": {
+                "value": "非营利组织",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P921": [
+            {
+              "snaktype": "value",
+              "property": "P921",
+              "hash": "e3a7e01ab1fce7164f3aebcad09765741ea2ed9c",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 21201,
+                  "id": "Q21201"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P921"
+        ],
+        "id": "Q163740$c2028440-4bf8-093b-1403-9dc9bf66f867",
+        "rank": "normal"
+      }
+    ],
+    "P2892": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2892",
+          "hash": "cceb515248b5881f5ad39384353c174b93ff675e",
+          "datavalue": {
+            "value": "C0029247",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$816810D0-2E17-4A0D-83FA-9258B8381615",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5a3fcc55b73b13f3af6371d937925214aba40c37",
+            "snaks": {
+              "P887": [
+                {
+                  "snaktype": "value",
+                  "property": "P887",
+                  "hash": "0f284e521850e663d708d293bf3ecf0e36528c45",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 118645058,
+                      "id": "Q118645058"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "0dffc9c217cd4550d6e1be4e56268ece7068efc2",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 118645236,
+                      "id": "Q118645236"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "d8ddd48761b0d6d139b24b5124a2e52e5974193d",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2023-05-24T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P887",
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P1889": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "43e5725e84c123a12cc20eaee28dd38a72996204",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 361647,
+              "id": "Q361647"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P5168": [
+            {
+              "snaktype": "value",
+              "property": "P5168",
+              "hash": "8fe67e99da3f2ac01e3becc875d4debc89cfc1bf",
+              "datavalue": {
+                "value": {
+                  "text": "NPO",
+                  "language": "de"
+                },
+                "type": "monolingualtext"
+              },
+              "datatype": "monolingualtext"
+            }
+          ],
+          "P1013": [
+            {
+              "snaktype": "value",
+              "property": "P1013",
+              "hash": "96abaa819a98e2c5af2fde8807398449fb55a1a8",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 64699537,
+                  "id": "Q64699537"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P5168",
+          "P1013"
+        ],
+        "id": "Q163740$8bde0f4b-49b8-c276-c519-94d8267d35bd",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "b2554b4200717e591c8197254059e47df955e110",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 48204,
+              "id": "Q48204"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q163740$51d7c0f6-4f76-2f26-80c0-1b26d5ea05ad",
+        "rank": "normal"
+      }
+    ],
+    "P12086": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P12086",
+          "hash": "5c6990cf825ab06821b2fe51ab648b75f19e5a1a",
+          "datavalue": {
+            "value": "Non-profit",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P9675": [
+            {
+              "snaktype": "value",
+              "property": "P9675",
+              "hash": "499fb31e705b3017efbe46e777d69afcbb4226ae",
+              "datavalue": {
+                "value": "87025",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P9675"
+        ],
+        "id": "Q163740$F0FA33E9-11F0-41C5-9592-9C04F0D0E2F9",
+        "rank": "normal"
+      }
+    ],
+    "P672": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P672",
+          "hash": "252a6db319d0efd5b127ccc9e70f3197e084931a",
+          "datavalue": {
+            "value": "N03.540.630",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P4900": [
+            {
+              "snaktype": "value",
+              "property": "P4900",
+              "hash": "5d548a9e86a4f0e6386eb77fd9b4eb31e39569ed",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 43229,
+                  "id": "Q43229"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P4900"
+        ],
+        "id": "Q163740$bee7e43d-4536-0144-3fe7-aa3490ede918",
+        "rank": "normal"
+      }
+    ],
+    "P1963": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "18155c05acb0e8b33b63a4b83f6788558e0d882d",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 2139,
+              "id": "P2139"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$79388778-485b-38eb-9874-e7bef79b64c5",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "0a2ca5beb3c5a1707eb5eeaa9770ab63e37a2784",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 8093,
+              "id": "P8093"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$6dfc0ede-4403-5750-c91c-bfeef989443e",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "07425c0ee325208feb2d6d28a9b0e1a0c4f211d7",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 6589,
+              "id": "P6589"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$d071a311-4181-f3a1-e7d4-82d987623aab",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "244c9467bc1b4ceb59418f20d6b58f587f14861e",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 571,
+              "id": "P571"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$52e502f9-41d6-bcfd-a414-f27db6d35d42",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "9d891a9014cc30869b6a0389e9dbb0d79b31ec3b",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 17,
+              "id": "P17"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$5f9c9918-46d4-c9c1-8789-76f254f3171a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "0bdca0fe58e3e53dfb9e6ba7f7ebdcde9f715173",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 3712,
+              "id": "P3712"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$0144d4a2-473d-5429-783e-b8d9a1bcec25",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "f83766485be14a1b1f8572633de9ecc1268952f2",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 859,
+              "id": "P859"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$04060856-47dd-c50f-2398-d8c14b80da8a",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "2e818d3ea2c681cad42151fb33fdc32d44f5f3a8",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 2541,
+              "id": "P2541"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$a8586fee-40d5-fe82-0d3c-97997e570ff8",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "a6275f0c238611febf6269a750e4b176d6866b78",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 1297,
+              "id": "P1297"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$f05d25c3-4ab8-a33d-b5dd-4dc4968de9d7",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "de13822377e756eb11d3dadfdb01cd16df6cbbd2",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 3057,
+              "id": "P3057"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$19583a26-4324-3c4b-95bd-fc658199e794",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "b96ed69b9298bbac6acee32a62582750c3aef0b9",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 1320,
+              "id": "P1320"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$7c9831e3-497d-2381-7527-5d0e03a3a592",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "294a3eea475dd0df0c8ffe44643d112d6a3b639b",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 131,
+              "id": "P131"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$e8678903-44f7-802d-c681-aa6063d900bd",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "35f838ae5c48f66168a6d38f22d5a61cf35277a9",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 13997,
+              "id": "P13997"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$ca2aa1ec-4296-aeee-32f1-e40601f2aad6",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "c8a7af2edfa0e2ebc2e16846d4e44135f42c3ee7",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 13210,
+              "id": "P13210"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q163740$063afda0-42c4-a9bb-9c69-cc572ac3e415",
+        "rank": "normal"
+      }
+    ],
+    "P13388": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P13388",
+          "hash": "4426c8bf7b45cd61d027914f18d9826dd0770abd",
+          "datavalue": {
+            "value": "isut194",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "ffadf57c450d01ca90499c0f56c1aa7e29ddd00c",
+              "datavalue": {
+                "value": "Nonprofit organizations",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$6A6C4EE9-456B-41F3-ACD7-1DC883D66A47",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3a2057be84ee35f25d46bc0fc23e330791c7bbb6",
+            "snaks": {
+              "P13388": [
+                {
+                  "snaktype": "value",
+                  "property": "P13388",
+                  "hash": "4426c8bf7b45cd61d027914f18d9826dd0770abd",
+                  "datavalue": {
+                    "value": "isut194",
+                    "type": "string"
+                  },
+                  "datatype": "external-id"
+                }
+              ],
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "077f749048025e52d493195f4cf603981f01810a",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 131863070,
+                      "id": "Q131863070"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "7d777e2c2d457dccb2c6d13aa1dd0f4fc464fa7e",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2025-03-16T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P13388",
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P13591": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P13591",
+          "hash": "b98ee0b3d0cd338dbf2980d7c5afa05804a970df",
+          "datavalue": {
+            "value": "concept/806b76c6-3fce-43b9-ad68-ebbb3847266d",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$080E30AE-B044-4DB1-9697-0E390D9F397D",
+        "rank": "normal"
+      }
+    ],
+    "P1036": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1036",
+          "hash": "075ee2a6961319401abf9df060aaf4ac0f44d5f6",
+          "datavalue": {
+            "value": "060",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$39D7D421-9CC2-4603-AE8E-1292732BE919",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "7a0a82d7d87203a22bfeeef8f9d95f1e7e1bd67e",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "3b090a7bae73c288393b2c8b9846cc7ed9a58f91",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 16583225,
+                      "id": "Q16583225"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P508": [
+                {
+                  "snaktype": "value",
+                  "property": "P508",
+                  "hash": "67cc06653e166ddcce18a5cfa73a92f318f78d9b",
+                  "datavalue": {
+                    "value": "2132",
+                    "type": "string"
+                  },
+                  "datatype": "external-id"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "6d4c9e5b0416a20f72876d06319d4d54168395a8",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2025-11-21T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P508",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P9322": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P9322",
+          "hash": "546103643a477d2904ee2d192c02de403aeac1eb",
+          "datavalue": {
+            "value": "h0000679-neziskove-organizace",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "2fbaa138d872935d2d9343644a0457b7df1d7d9b",
+              "datavalue": {
+                "value": "neziskové organizace",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$A588CE7A-E2A8-408A-A0F6-7D7D1D8952D7",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P9322",
+          "hash": "1be5a58716c9d3ed289fe015d782d84ea6c63b59",
+          "datavalue": {
+            "value": "h0000680-neziskovy-sektor",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "1a81d3c2ddec00583e8767b4e3a8abde2ee2959f",
+              "datavalue": {
+                "value": "neziskový sektor",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810"
+        ],
+        "id": "Q163740$1FDA39AC-9B5C-42C4-9C79-87F66230F7DA",
+        "rank": "normal"
+      }
+    ],
+    "P9437": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P9437",
+          "hash": "71d6dcc66b7c63709fc5f8ace620fd4aaf20f476",
+          "datavalue": {
+            "value": "296451",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$121B1DEF-0B25-43AC-B66B-C981CC951B61",
+        "rank": "normal"
+      }
+    ],
+    "P14541": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P14541",
+          "hash": "0b1d08cf73793915c1e474cc8a16782ac719ff9d",
+          "datavalue": {
+            "value": "HKT0l",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "fcd693e857e509d756833ced3b1a367d16fda7cf",
+              "datavalue": {
+                "value": "非营利组织",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P5017": [
+            {
+              "snaktype": "value",
+              "property": "P5017",
+              "hash": "4102f68ef6a3e38f38a98753d6cc1bfbff5c97c5",
+              "datavalue": {
+                "value": {
+                  "time": "+2022-01-20T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P2579": [
+            {
+              "snaktype": "value",
+              "property": "P2579",
+              "hash": "aed8949ee7ee62f721abf1b8d83d62175bd2f1ae",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1118654,
+                  "id": "Q1118654"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P5017",
+          "P2579"
+        ],
+        "id": "Q163740$77FBFF18-9F6A-4425-A0B2-CBBF9A5BCE45",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P14541",
+          "hash": "1091599db496d953c9b79833f15ec9a400636195",
+          "datavalue": {
+            "value": "3eoOnw",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "qualifiers": {
+          "P1810": [
+            {
+              "snaktype": "value",
+              "property": "P1810",
+              "hash": "fcd693e857e509d756833ced3b1a367d16fda7cf",
+              "datavalue": {
+                "value": "非营利组织",
+                "type": "string"
+              },
+              "datatype": "string"
+            }
+          ],
+          "P5017": [
+            {
+              "snaktype": "value",
+              "property": "P5017",
+              "hash": "096b79c4faa5936ed0cc9e9f4a2bde6d96bd25c7",
+              "datavalue": {
+                "value": {
+                  "time": "+2023-03-20T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ],
+          "P2579": [
+            {
+              "snaktype": "value",
+              "property": "P2579",
+              "hash": "5cf7f5c2a90e98a5739940e28d1b0e72a5d3a9ea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 21201,
+                  "id": "Q21201"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P1810",
+          "P5017",
+          "P2579"
+        ],
+        "id": "Q163740$12582136-F6CE-4CBE-AB2B-2F215DCC00DA",
+        "rank": "normal"
+      }
+    ],
+    "P13772": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P13772",
+          "hash": "35309a49225751a376b301a44666868d26ca8041",
+          "datavalue": {
+            "value": "nonprofit-organizations",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q163740$9C40995E-E482-48C1-861A-6856BF7F5D8A",
+        "rank": "normal"
+      }
+    ]
+  }
+}

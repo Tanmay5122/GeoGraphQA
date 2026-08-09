@@ -1,0 +1,158 @@
+{
+  "type": "item",
+  "id": "Q52110228",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "geopolitical group"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "group of independent or autonomous territories sharing a given set of traits"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "international community"
+      },
+      {
+        "language": "en",
+        "value": "group of countries"
+      },
+      {
+        "language": "en",
+        "value": "geopolitical community"
+      },
+      {
+        "language": "en",
+        "value": "group of geopolitical entities"
+      }
+    ]
+  },
+  "claims": {
+    "P1889": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "1b8ae9833e494ff596ad996f2ead294abc853e11",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 245065,
+              "id": "Q245065"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q52110228$a65976f2-4bff-fb59-88cc-0144a6ac18c1",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "de7639385c7a86a8ce35b1f425f0805ef8acb502",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 484652,
+              "id": "Q484652"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q52110228$af830dac-4c8a-7572-6d19-348c85195d60",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "6ce028a1a687e3ae7f7bab6cee8b52ae2a042e32",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1774161,
+              "id": "Q1774161"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q52110228$17c3686f-4287-27c4-c2df-1bf3e45271b4",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "551ad033a9f4de0ab7a8c85438e0c1a3504dae5a",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1335818,
+              "id": "Q1335818"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q52110228$e57ffb98-4e3f-a816-dee9-3bbf2b4b81a7",
+        "rank": "normal"
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "9781f8e8a809aacd7042ba9a3bc355bc1add8758",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 16887380,
+              "id": "Q16887380"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q52110228$a603832d-45b5-5b48-9e41-40c7f7714171",
+        "rank": "normal"
+      }
+    ],
+    "P527": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "6bb43ef2ad0124d9ef92de44dec76c19ad45e306",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 3624078,
+              "id": "Q3624078"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q52110228$c21a07ac-4fee-205f-c324-b6c59a2c65b2",
+        "rank": "normal"
+      }
+    ]
+  }
+}

@@ -110,5 +110,115 @@
     "confidence": 0.8333333333333334,
     "aliases": [],
     "resolved": true
+  },
+  "country::india": {
+    "original_name": "India",
+    "canonical_name": "India",
+    "entity_type": "COUNTRY",
+    "entity_id": "wikidata:Q668",
+    "wikidata_id": "Q668",
+    "wikipedia_title": null,
+    "description": "country in South Asia",
+    "confidence": 0.75,
+    "aliases": [],
+    "resolved": true
+  },
+  "ocean::indian ocean": {
+    "original_name": "Indian Ocean",
+    "canonical_name": "Indian Ocean",
+    "entity_type": "OCEAN",
+    "entity_id": "wikidata:Q1239",
+    "wikidata_id": "Q1239",
+    "wikipedia_title": null,
+    "description": "ocean bounded by Africa, Asia, Australia, and Antarctica",
+    "confidence": 0.75,
+    "aliases": [],
+    "resolved": true
+  },
+  "country::pakistan": {
+    "original_name": "Pakistan",
+    "canonical_name": "Pakistan",
+    "entity_type": "COUNTRY",
+    "entity_id": "wikidata:Q843",
+    "wikidata_id": "Q843",
+    "wikipedia_title": null,
+    "description": "sovereign state in South Asia",
+    "confidence": 0.75,
+    "aliases": [],
+    "resolved": true
+  },
+  "country::china": {
+    "original_name": "China",
+    "canonical_name": "People's Republic of China",
+    "entity_type": "COUNTRY",
+    "entity_id": "wikidata:Q148",
+    "wikidata_id": "Q148",
+    "wikipedia_title": null,
+    "description": "country in East Asia",
+    "confidence": 0.5,
+    "aliases": [
+      "China PR"
+    ],
+    "resolved": true
+  },
+  "country::maldives": {
+    "original_name": "Maldives",
+    "canonical_name": "Maldives",
+    "entity_type": "COUNTRY",
+    "entity_id": "wikidata:Q826",
+    "wikidata_id": "Q826",
+    "wikipedia_title": null,
+    "description": "sovereign state in South Asia, situated on an archipelago in the Arabian Sea",
+    "confidence": 0.75,
+    "aliases": [],
+    "resolved": true
+  },
+  "language::sanskrit": {
+    "original_name": "Sanskrit",
+    "canonical_name": "Sanskrit",
+    "entity_type": "LANGUAGE",
+    "entity_id": "wikidata:Q11059",
+    "wikidata_id": "Q11059",
+    "wikipedia_title": null,
+    "description": "ancient Indo-Aryan language of South Asia",
+    "confidence": 0.75,
+    "aliases": [],
+    "resolved": true
+  },
+  "religion::hinduism": {
+    "original_name": "Hinduism",
+    "canonical_name": "Hinduism",
+    "entity_type": "RELIGION",
+    "entity_id": "wikidata:Q9089",
+    "wikidata_id": "Q9089",
+    "wikipedia_title": null,
+    "description": "religion widely practiced in the Indian subcontinent",
+    "confidence": 0.75,
+    "aliases": [],
+    "resolved": true
+  },
+  "location::brics": {
+    "original_name": "BRICS",
+    "canonical_name": "BRICS",
+    "entity_type": "LOCATION",
+    "entity_id": "location:brics",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "description": null,
+    "confidence": 0.438,
+    "aliases": [],
+    "resolved": false
+  },
+  "location::new delhi": {
+    "original_name": "New Delhi",
+    "canonical_name": "New Delhi",
+    "entity_type": "LOCATION",
+    "entity_id": "location:new_delhi",
+    "wikidata_id": null,
+    "wikipedia_title": null,
+    "description": null,
+    "confidence": 0.43,
+    "aliases": [],
+    "resolved": false
   }
 }

@@ -1,0 +1,435 @@
+{
+  "type": "item",
+  "id": "Q1149652",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "district of India"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "third-level administrative division in India, below the level of a states or territories, but above the subdivision and subdistrict levels"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "district"
+      },
+      {
+        "language": "en",
+        "value": "Indian district"
+      }
+    ]
+  },
+  "claims": {
+    "P17": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P17",
+          "hash": "18fb076bdc1c07e578546d1670ba193b768531ac",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 668,
+              "id": "Q668"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "q1149652$b83aa52c-4b8c-4e33-844f-00269fc8d05f",
+        "rank": "normal"
+      }
+    ],
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "b2c7b3df151a210e1d195da0de05e285d1c99c36",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 2365748,
+              "id": "Q2365748"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "q1149652$46174923-41b1-538a-6d7a-99c6c0e17c10",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "713377658ab2ff8a2ad3e425c78412688004a52f",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 12357920,
+              "id": "Q12357920"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$8a22e0a1-441e-b6ae-550e-2ef752e06b3c",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "cc78d08aabdc80fecfe8b838a3692facdc55d012",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 125855456,
+              "id": "Q125855456"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$563640e4-434b-2426-4d3d-b184f1ba66bd",
+        "rank": "normal"
+      }
+    ],
+    "P910": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P910",
+          "hash": "cc24e5167bfbc46530b4b7337a56c4e733b81939",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 8383492,
+              "id": "Q8383492"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$65C1B421-F898-49DA-97B6-C4BEEC7F46B1",
+        "rank": "normal"
+      }
+    ],
+    "P646": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P646",
+          "hash": "b442ce128fd2a0c311ad28cda884e5d7e362f42f",
+          "datavalue": {
+            "value": "/m/0hzcgc2",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1149652$25840cb5-41d7-c8a7-31be-e7837478f569",
+        "rank": "normal"
+      }
+    ],
+    "P2354": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2354",
+          "hash": "29399112e90b3dca572664cb4e43073a3969f568",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 15726398,
+              "id": "Q15726398"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$d0b794c8-4e56-e338-0c15-63ffe7036e16",
+        "rank": "normal"
+      }
+    ],
+    "P1813": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "295350e8cae0b7e7ef2c911fc5e490441f01b986",
+          "datavalue": {
+            "value": {
+              "text": "district",
+              "language": "en"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q1149652$8938f962-4217-b1a3-59a9-07cd5ddaef74",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "1fa3b5eb4c430d74714863206926e8e2cff250e1",
+          "datavalue": {
+            "value": {
+              "text": "Distrikt",
+              "language": "de"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q1149652$485bbf80-4f70-5570-7077-6c05aeab9903",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1813",
+          "hash": "a23f97da5105595922ec80f34ed8ab20f94aca5a",
+          "datavalue": {
+            "value": {
+              "text": "district",
+              "language": "fr"
+            },
+            "type": "monolingualtext"
+          },
+          "datatype": "monolingualtext"
+        },
+        "type": "statement",
+        "id": "Q1149652$2984614a-4efb-2eda-dc1a-3a47b9826ace",
+        "rank": "normal"
+      }
+    ],
+    "P373": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P373",
+          "hash": "b2eed1c1d3574c59a749d0c7a7237655d5a8c449",
+          "datavalue": {
+            "value": "Districts of India",
+            "type": "string"
+          },
+          "datatype": "string"
+        },
+        "type": "statement",
+        "id": "Q1149652$E5716F8F-6B9E-4FF4-825A-FD6BBF41DC1B",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2fba9d796ddb3529f6b401baac17c21d8352c0cf",
+            "snaks": {
+              "P3452": [
+                {
+                  "snaktype": "value",
+                  "property": "P3452",
+                  "hash": "fb0c118beb38ba86de1c7bd480e8ccb78c83dce4",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 8383492,
+                      "id": "Q8383492"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P3452"
+            ]
+          }
+        ]
+      }
+    ],
+    "P5869": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P5869",
+          "hash": "65d2d7c5fe8d6065009c0c10989583a73cea2b86",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 548518,
+              "id": "Q548518"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$6fa98e03-44b8-f44a-c64d-8749c121bcf3",
+        "rank": "normal"
+      }
+    ],
+    "P527": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P527",
+          "hash": "f1e6885c0a88a05f6875cb0b7ff6b97e4a199c1f",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 7631016,
+              "id": "Q7631016"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$e0fb973c-4333-116f-3e31-113ce52abfaf",
+        "rank": "normal"
+      }
+    ],
+    "P8408": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P8408",
+          "hash": "d8f9671541900e432745df1ade39540d241e3b17",
+          "datavalue": {
+            "value": "District-India",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q1149652$5D8FF032-2ADB-4AB9-A610-0FF4C164EFBF",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "9a681f9dd95c90224547c404e11295f4f7dcf54e",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "9d5780dddffa8746637a9929a936ab6b0f601e24",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 64139102,
+                      "id": "Q64139102"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ],
+              "P813": [
+                {
+                  "snaktype": "value",
+                  "property": "P813",
+                  "hash": "622a5a27fa5b25e7e7984974e9db494cf8460990",
+                  "datavalue": {
+                    "value": {
+                      "time": "+2020-07-09T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248",
+              "P813"
+            ]
+          }
+        ]
+      }
+    ],
+    "P361": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P361",
+          "hash": "e2d04472e01edd2463b98244894b8ee7a0f0b72a",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1230708,
+              "id": "Q1230708"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$9e6f3e57-49b5-cdb8-442e-771cd56a719d",
+        "rank": "normal"
+      }
+    ],
+    "P1114": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1114",
+          "hash": "7e22cab6732f39c19fa1165daebaf00af77003f6",
+          "datavalue": {
+            "value": {
+              "amount": "+743",
+              "unit": "1"
+            },
+            "type": "quantity"
+          },
+          "datatype": "quantity"
+        },
+        "type": "statement",
+        "id": "Q1149652$e4d7b247-4957-dcce-abf9-590b98214474",
+        "rank": "normal"
+      }
+    ],
+    "P6186": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P6186",
+          "hash": "3c9a6cddb5279b71d647a5be1ea2537d4079a890",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 7451274,
+              "id": "Q7451274"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q1149652$dc0ecba0-42be-ea1f-c60d-f30780673a7a",
+        "rank": "normal"
+      }
+    ]
+  }
+}

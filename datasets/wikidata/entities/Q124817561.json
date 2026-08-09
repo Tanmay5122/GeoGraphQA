@@ -1,0 +1,140 @@
+{
+  "type": "item",
+  "id": "Q124817561",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "operation point"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "any feature on a railway where an operation can take place"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "8a245e016bbbe5a236baf7b460f7776c94d40a97",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 800279,
+              "id": "Q800279"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q124817561$0716FD86-82F9-48C6-9BCF-B1E17A408969",
+        "rank": "normal"
+      }
+    ],
+    "P1963": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "044d849d291c52c1e4c1eea1c669cfba1a5f2758",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 1103,
+              "id": "P1103"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q124817561$836ACB50-0B25-49EA-85B9-E445B7564096",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1963",
+          "hash": "6ab5d6b5c8ae61ee96425eb86109a52a8c21ecbd",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 5595,
+              "id": "P5595"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q124817561$8D9C77CC-5EE4-4DD4-904F-352F780A9CE9",
+        "rank": "normal"
+      }
+    ],
+    "P2581": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2581",
+          "hash": "bb166d32e695827ee620cffd199be03bd9a10352",
+          "datavalue": {
+            "value": "03246527n",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q124817561$D8505EDB-648B-46ED-B6BD-37BD8C9D5FB3",
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "248ac337a217a5f5eed7139a82a4e60931611af0",
+            "snaks": {
+              "P248": [
+                {
+                  "snaktype": "value",
+                  "property": "P248",
+                  "hash": "25b816aab41db18565946259c950aed6de05dd1e",
+                  "datavalue": {
+                    "value": {
+                      "entity-type": "item",
+                      "numeric-id": 4837690,
+                      "id": "Q4837690"
+                    },
+                    "type": "wikibase-entityid"
+                  },
+                  "datatype": "wikibase-item"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P248"
+            ]
+          }
+        ]
+      }
+    ],
+    "P2671": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P2671",
+          "hash": "128dc9c8afdb2ce9df7bbdc1b5ddff80023773c3",
+          "datavalue": {
+            "value": "/g/121pkvsb",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q124817561$F1EA4E80-5BE6-4DE9-8A25-06A74CF4EEE4",
+        "rank": "normal"
+      }
+    ]
+  }
+}

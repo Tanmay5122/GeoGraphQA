@@ -1,0 +1,80 @@
+{
+  "type": "item",
+  "id": "Q119812366",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "online work"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "creative work accessible by an internet service"
+    }
+  },
+  "aliases": {},
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "fbcb4164e60060baa6eee2d89e2113f64194e8f3",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 17537576,
+              "id": "Q17537576"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "q119812366$7af4942f-4447-9ec3-02f7-0e5b7ae926a6",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "863096ecd348a29cf24431703218dc0405eb8126",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1668024,
+              "id": "Q1668024"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q119812366$07ca1a5b-447d-41d7-4282-8f9b3738bdb9",
+        "rank": "normal"
+      }
+    ],
+    "P437": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P437",
+          "hash": "8ed89d7950d3d2aef771ec9b4aa756407efb8f1d",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1714118,
+              "id": "Q1714118"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q119812366$aa34f7cc-4c28-ae53-614e-072cd40a43a5",
+        "rank": "normal"
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@ from __future__ import annotations
 import spacy
 from spacy.language import Language
 
-from backend.models.graph_models import GraphNode
+from backend.graph.graph_models import GraphNode
 from backend.graph.id_utils import create_node_id
 from backend.models.article import Article
 

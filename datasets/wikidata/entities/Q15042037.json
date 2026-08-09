@@ -1,0 +1,186 @@
+{
+  "type": "item",
+  "id": "Q15042037",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "statistical territorial entity"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "areas designated as significant due to high population density, economic activity, or other reasons"
+    }
+  },
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "statistical area"
+      },
+      {
+        "language": "en",
+        "value": "statistical region"
+      }
+    ]
+  },
+  "claims": {
+    "P279": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P279",
+          "hash": "b8e1899c93b16cebcd88a24af1bf2034a77d18d1",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 15642541,
+              "id": "Q15642541"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q15042037$5261e12b-4573-5e9d-0508-0a98456e3234",
+        "rank": "normal"
+      }
+    ],
+    "P1889": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "8988675f799d32a88e7e778c50009d9cff6d919c",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 56061,
+              "id": "Q56061"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q15042037$0e7cfacf-4b5c-f338-859b-9db39b981e9b",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1889",
+          "hash": "8adf0fb4d211bda3495882a4bb7738a845229586",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 1048835,
+              "id": "Q1048835"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q15042037$fdba44b1-48b9-63cd-d8ae-a6f088513976",
+        "rank": "normal"
+      }
+    ],
+    "P1014": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1014",
+          "hash": "83c84a233261bb01d8d23c15d8e25ae199c5180b",
+          "datavalue": {
+            "value": "300387355",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q15042037$C94A75ED-37E9-44E0-AFFC-C84B6F33DAD0",
+        "rank": "normal"
+      }
+    ],
+    "P31": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P31",
+          "hash": "38d77e2554e6604c0fdd5726792a611e2f6e9428",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "numeric-id": 15709883,
+              "id": "Q15709883"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-item"
+        },
+        "type": "statement",
+        "id": "Q15042037$a5665c32-4901-11e6-0999-c876fdca1ffd",
+        "rank": "normal"
+      }
+    ],
+    "P1687": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1687",
+          "hash": "a677f719df5f0f9cd83b489e2488805d0364b811",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 8138,
+              "id": "P8138"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q15042037$210bf945-4d89-37cf-6935-d1d820e97c9f",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P1687",
+          "hash": "2ae141ab67c50b66d7b09f6c96b3af8907b93ebe",
+          "datavalue": {
+            "value": {
+              "entity-type": "property",
+              "numeric-id": 10888,
+              "id": "P10888"
+            },
+            "type": "wikibase-entityid"
+          },
+          "datatype": "wikibase-property"
+        },
+        "type": "statement",
+        "id": "Q15042037$27e5897a-4c1a-f6c0-e744-9205984f1d24",
+        "rank": "normal"
+      }
+    ],
+    "P10730": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P10730",
+          "hash": "efe71846a29a54668a270e719e2d2543d7007711",
+          "datavalue": {
+            "value": "StatisticalArea",
+            "type": "string"
+          },
+          "datatype": "external-id"
+        },
+        "type": "statement",
+        "id": "Q15042037$4a17f2d0-431f-85c5-310d-8a798468a0e5",
+        "rank": "normal"
+      }
+    ]
+  }
+}
